@@ -1,0 +1,30 @@
+{
+  "latest": "0.5.55-dev",
+  "tag": "v0.5.55-dev",
+  "patches": [
+    {
+      "name": "浪理财-Lite-0.5.26-dev-至-0.5.55-dev.llpatch",
+      "from": "0.5.26-dev",
+      "to": "0.5.55-dev",
+      "tag": "v0.5.55-dev",
+      "size": 1119387,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.55-dev/浪理财-Lite-0.5.26-dev-至-0.5.55-dev.llpatch"
+    },
+    {
+      "name": "浪理财-Lite-0.5.53-dev-至-0.5.55-dev.llpatch",
+      "from": "0.5.53-dev",
+      "to": "0.5.55-dev",
+      "tag": "v0.5.55-dev",
+      "size": 794873,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.55-dev/浪理财-Lite-0.5.53-dev-至-0.5.55-dev.llpatch"
+    },
+    {
+      "name": "浪理财-Lite-0.5.54-dev-至-0.5.55-dev.llpatch",
+      "from": "0.5.54-dev",
+      "to": "0.5.55-dev",
+      "tag": "v0.5.55-dev",
+      "size": 795285,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.55-dev/浪理财-Lite-0.5.54-dev-至-0.5.55-dev.llpatch"
+    }
+  ]
+}
