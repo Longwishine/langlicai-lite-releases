@@ -1,12 +1,20 @@
 {
-  "latest": "1.0.8",
-  "tag": "v1.0.8",
+  "latest": "1.0.9",
+  "tag": "v1.0.9",
   "notes": [
-    "市场界面「市场天气 / 全球天气」下方新增实时美东交易时钟卡片",
-    "左侧模拟指针表盘 + 等宽数字美东时间（自动区分 EST / EDT）",
-    "右侧展示当前交易时段图标与名称、时段进度条及下一时段精确倒计时"
+    "允许现金账户为负，支持券商融资买入与负现金流水录入",
+    "资产卡片与分币种弹窗自动标识「融资余额 / 融资买入中」",
+    "负现金状态下资产分布环形图继续正常展示持仓占比与实际杠杆仓位"
   ],
   "history": [
+    {
+      "version": "1.0.9",
+      "notes": [
+        "允许现金账户为负，支持券商融资买入与负现金流水录入",
+        "资产卡片与分币种弹窗自动标识「融资余额 / 融资买入中」",
+        "负现金状态下资产分布环形图继续正常展示持仓占比与实际杠杆仓位"
+      ]
+    },
     {
       "version": "1.0.8",
       "notes": [
@@ -77,52 +85,44 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.8.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.9.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.8",
-      "tag": "v1.0.8",
-      "size": 1283930,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-0.5.26-dev-to-1.0.8.llpatch"
+      "to": "1.0.9",
+      "tag": "v1.0.9",
+      "size": 1274578,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.9/langlicai-lite-0.5.26-dev-to-1.0.9.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.8.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.9.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.8",
-      "tag": "v1.0.8",
-      "size": 1002668,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-0.5.59-dev-to-1.0.8.llpatch"
+      "to": "1.0.9",
+      "tag": "v1.0.9",
+      "size": 1089247,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.9/langlicai-lite-0.5.59-dev-to-1.0.9.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.8.llpatch",
+      "name": "langlicai-lite-1.0-to-1.0.9.llpatch",
       "from": "1.0",
-      "to": "1.0.8",
-      "tag": "v1.0.8",
-      "size": 1032895,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0-to-1.0.8.llpatch"
+      "to": "1.0.9",
+      "tag": "v1.0.9",
+      "size": 1062270,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.9/langlicai-lite-1.0-to-1.0.9.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.5-to-1.0.8.llpatch",
-      "from": "1.0.5",
-      "to": "1.0.8",
-      "tag": "v1.0.8",
-      "size": 813534,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0.5-to-1.0.8.llpatch"
-    },
-    {
-      "name": "langlicai-lite-1.0.6-to-1.0.8.llpatch",
-      "from": "1.0.6",
-      "to": "1.0.8",
-      "tag": "v1.0.8",
-      "size": 830777,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0.6-to-1.0.8.llpatch"
-    },
-    {
-      "name": "langlicai-lite-1.0.7-to-1.0.8.llpatch",
+      "name": "langlicai-lite-1.0.7-to-1.0.9.llpatch",
       "from": "1.0.7",
-      "to": "1.0.8",
-      "tag": "v1.0.8",
-      "size": 812108,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0.7-to-1.0.8.llpatch"
+      "to": "1.0.9",
+      "tag": "v1.0.9",
+      "size": 792933,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.9/langlicai-lite-1.0.7-to-1.0.9.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.8-to-1.0.9.llpatch",
+      "from": "1.0.8",
+      "to": "1.0.9",
+      "tag": "v1.0.9",
+      "size": 317029,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.9/langlicai-lite-1.0.8-to-1.0.9.llpatch"
     }
   ]
 }
