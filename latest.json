@@ -1,14 +1,16 @@
 {
-  "latest": "1.1.7",
-  "tag": "v1.1.7",
+  "latest": "1.1.8",
+  "tag": "v1.1.8",
   "notes": [
-    "东财股吧接入无头 WebView 兜底渲染与 Cookie 复用，修复无年份时间解析与首页置顶广告过滤",
-    "「市场」分享卡片国旗改为直角完整展示，不再进行圆角裁切",
-    "优化「热力图」底部色卡与控件排版：独立 −3% ~ +3% 胶囊色卡条与下方控件/状态栏分层对齐",
-    "「数据」页「股票池市场」升级为标准三段式胶囊选中控件，与外观切换保持一致",
-    "全新设计「交易流水」明细列表（分类筛选 + 标的图标 + 语义标签）与「交易录入」票据表单（分段选择 + 双列输入 + 实时总额预估）"
+    "修复热力图底部色卡与工具栏：恢复单行 44dp 均衡排版（与顶部工具栏一致），兼容折叠屏展开与合盖双尺寸"
   ],
   "history": [
+    {
+      "version": "1.1.8",
+      "notes": [
+        "修复热力图底部色卡与工具栏：恢复单行 44dp 均衡排版（与顶部工具栏一致），兼容折叠屏展开与合盖双尺寸"
+      ]
+    },
     {
       "version": "1.1.7",
       "notes": [
@@ -206,12 +208,20 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-1.1.6-to-1.1.7.llpatch",
+      "name": "langlicai-lite-1.1.6-to-1.1.8.llpatch",
       "from": "1.1.6",
-      "to": "1.1.7",
-      "tag": "v1.1.7",
-      "size": 964285,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.7/langlicai-lite-1.1.6-to-1.1.7.llpatch"
+      "to": "1.1.8",
+      "tag": "v1.1.8",
+      "size": 943483,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.8/langlicai-lite-1.1.6-to-1.1.8.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.1.7-to-1.1.8.llpatch",
+      "from": "1.1.7",
+      "to": "1.1.8",
+      "tag": "v1.1.8",
+      "size": 259039,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.8/langlicai-lite-1.1.7-to-1.1.8.llpatch"
     }
   ]
 }
