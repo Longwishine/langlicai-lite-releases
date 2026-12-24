@@ -1,10 +1,20 @@
 {
-  "latest": "1.0.10",
-  "tag": "v1.0.10",
+  "latest": "1.0.11",
+  "tag": "v1.0.11",
   "notes": [
-    "美化暂无数据时的市场/全球天气卡片：新增极简雾云矢量图标、`--°` 占位与「暂无行情」胶囊"
+    "全面适配特殊交易日（半日市提前收盘 / 节假日休市）",
+    "交易时钟新增「半日市 · 13:00」提示标签，盘后结束精确区分节假日休市与周末",
+    "总资产走势图（全天）及个股分时横轴按当日实际收盘时间动态缩放"
   ],
   "history": [
+    {
+      "version": "1.0.11",
+      "notes": [
+        "全面适配特殊交易日（半日市提前收盘 / 节假日休市）",
+        "交易时钟新增「半日市 · 13:00」提示标签，盘后结束精确区分节假日休市与周末",
+        "总资产走势图（全天）及个股分时横轴按当日实际收盘时间动态缩放"
+      ]
+    },
     {
       "version": "1.0.10",
       "notes": [
@@ -89,44 +99,44 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.10.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.11.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.10",
-      "tag": "v1.0.10",
-      "size": 1251793,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.10/langlicai-lite-0.5.26-dev-to-1.0.10.llpatch"
+      "to": "1.0.11",
+      "tag": "v1.0.11",
+      "size": 1253094,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.11/langlicai-lite-0.5.26-dev-to-1.0.11.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.10.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.11.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.10",
-      "tag": "v1.0.10",
-      "size": 1074815,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.10/langlicai-lite-0.5.59-dev-to-1.0.10.llpatch"
+      "to": "1.0.11",
+      "tag": "v1.0.11",
+      "size": 1077662,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.11/langlicai-lite-0.5.59-dev-to-1.0.11.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.10.llpatch",
+      "name": "langlicai-lite-1.0-to-1.0.11.llpatch",
       "from": "1.0",
-      "to": "1.0.10",
-      "tag": "v1.0.10",
-      "size": 1054477,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.10/langlicai-lite-1.0-to-1.0.10.llpatch"
+      "to": "1.0.11",
+      "tag": "v1.0.11",
+      "size": 1064282,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.11/langlicai-lite-1.0-to-1.0.11.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.8-to-1.0.10.llpatch",
-      "from": "1.0.8",
-      "to": "1.0.10",
-      "tag": "v1.0.10",
-      "size": 652142,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.10/langlicai-lite-1.0.8-to-1.0.10.llpatch"
-    },
-    {
-      "name": "langlicai-lite-1.0.9-to-1.0.10.llpatch",
+      "name": "langlicai-lite-1.0.9-to-1.0.11.llpatch",
       "from": "1.0.9",
-      "to": "1.0.10",
-      "tag": "v1.0.10",
-      "size": 667707,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.10/langlicai-lite-1.0.9-to-1.0.10.llpatch"
+      "to": "1.0.11",
+      "tag": "v1.0.11",
+      "size": 651030,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.11/langlicai-lite-1.0.9-to-1.0.11.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.10-to-1.0.11.llpatch",
+      "from": "1.0.10",
+      "to": "1.0.11",
+      "tag": "v1.0.11",
+      "size": 333797,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.11/langlicai-lite-1.0.10-to-1.0.11.llpatch"
     }
   ]
 }
