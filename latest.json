@@ -1,11 +1,24 @@
 {
-  "latest": "1.0.16",
-  "tag": "v1.0.16",
+  "latest": "1.1.0",
+  "tag": "v1.1.0",
   "notes": [
-    "修复个股分享卡片硬币内 Logo 与瓷白币面残留透明度 Bug，恢复 100% 锐利清晰",
-    "保留灵动的 -22° 倾斜透视角度（Logo 与币面严格同平面不失真），侧壁 18px 精细齿纹"
+    "外观支持「跟随系统 / 浅色 / 深色」三段切换，并同步切换应用桌面图标",
+    "全量热更新覆盖：0.5.6-dev 至 1.0.16 全部 71 个支持热升级的历史版本均已上架直达 1.1.0 的 .llpatch",
+    "新增「市场/全球/持仓天气」分享卡片与「已实现收益汇总 / 单笔交割单」分享卡片",
+    "升级持仓组合汇总卡与走势图分享卡片排版（新增期间高/低/振幅三项摘要）",
+    "架构模块化与流畅度优化：缺图负缓存、位图即时回收、时钟秒级刷新零对象分配"
   ],
   "history": [
+    {
+      "version": "1.1.0",
+      "notes": [
+        "外观支持「跟随系统 / 浅色 / 深色」三段切换，并同步切换应用桌面图标",
+        "全量热更新覆盖：0.5.6-dev 至 1.0.16 全部 71 个支持热升级的历史版本均已上架直达 1.1.0 的 .llpatch",
+        "新增「市场/全球/持仓天气」分享卡片与「已实现收益汇总 / 单笔交割单」分享卡片",
+        "升级持仓组合汇总卡与走势图分享卡片排版（新增期间高/低/振幅三项摘要）",
+        "架构模块化与流畅度优化：缺图负缓存、位图即时回收、时钟秒级刷新零对象分配"
+      ]
+    },
     {
       "version": "1.0.16",
       "notes": [
@@ -131,44 +144,572 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.16.llpatch",
+      "name": "langlicai-lite-0.5.6-dev-to-1.1.0.llpatch",
+      "from": "0.5.6-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1512806,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.6-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.7-dev-to-1.1.0.llpatch",
+      "from": "0.5.7-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1532498,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.7-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.8-dev-to-1.1.0.llpatch",
+      "from": "0.5.8-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1493811,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.8-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.9-dev-to-1.1.0.llpatch",
+      "from": "0.5.9-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1479246,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.9-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.10-dev-to-1.1.0.llpatch",
+      "from": "0.5.10-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1501098,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.10-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.11-dev-to-1.1.0.llpatch",
+      "from": "0.5.11-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1441366,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.11-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.12-dev-to-1.1.0.llpatch",
+      "from": "0.5.12-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1438802,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.12-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.13-dev-to-1.1.0.llpatch",
+      "from": "0.5.13-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1423265,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.13-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.14-dev-to-1.1.0.llpatch",
+      "from": "0.5.14-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1412599,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.14-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.15-dev-to-1.1.0.llpatch",
+      "from": "0.5.15-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1413137,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.15-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.16-dev-to-1.1.0.llpatch",
+      "from": "0.5.16-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1390675,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.16-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.17-dev-to-1.1.0.llpatch",
+      "from": "0.5.17-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1344447,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.17-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.18-dev-to-1.1.0.llpatch",
+      "from": "0.5.18-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1379217,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.18-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.19-dev-to-1.1.0.llpatch",
+      "from": "0.5.19-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1379204,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.19-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.20-dev-to-1.1.0.llpatch",
+      "from": "0.5.20-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1390839,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.20-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.21-dev-to-1.1.0.llpatch",
+      "from": "0.5.21-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1396096,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.21-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.22-dev-to-1.1.0.llpatch",
+      "from": "0.5.22-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1386953,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.22-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.23-dev-to-1.1.0.llpatch",
+      "from": "0.5.23-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1415324,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.23-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.24-dev-to-1.1.0.llpatch",
+      "from": "0.5.24-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1380542,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.24-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.25-dev-to-1.1.0.llpatch",
+      "from": "0.5.25-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1359919,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.25-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.26-dev-to-1.1.0.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.16",
-      "tag": "v1.0.16",
-      "size": 1280921,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.16/langlicai-lite-0.5.26-dev-to-1.0.16.llpatch"
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1337591,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.26-dev-to-1.1.0.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.16.llpatch",
+      "name": "langlicai-lite-0.5.27-dev-to-1.1.0.llpatch",
+      "from": "0.5.27-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1363260,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.27-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.28-dev-to-1.1.0.llpatch",
+      "from": "0.5.28-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1385086,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.28-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.29-dev-to-1.1.0.llpatch",
+      "from": "0.5.29-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1377437,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.29-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.30-dev-to-1.1.0.llpatch",
+      "from": "0.5.30-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1358230,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.30-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.31-dev-to-1.1.0.llpatch",
+      "from": "0.5.31-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1386774,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.31-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.32-dev-to-1.1.0.llpatch",
+      "from": "0.5.32-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1344350,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.32-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.33-dev-to-1.1.0.llpatch",
+      "from": "0.5.33-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1368452,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.33-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.34-dev-to-1.1.0.llpatch",
+      "from": "0.5.34-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1362816,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.34-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.35-dev-to-1.1.0.llpatch",
+      "from": "0.5.35-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1358335,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.35-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.36-dev-to-1.1.0.llpatch",
+      "from": "0.5.36-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1360817,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.36-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.37-dev-to-1.1.0.llpatch",
+      "from": "0.5.37-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1362971,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.37-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.38-dev-to-1.1.0.llpatch",
+      "from": "0.5.38-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1352714,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.38-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.39-dev-to-1.1.0.llpatch",
+      "from": "0.5.39-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1372544,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.39-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.40-dev-to-1.1.0.llpatch",
+      "from": "0.5.40-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1350788,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.40-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.41-dev-to-1.1.0.llpatch",
+      "from": "0.5.41-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1311636,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.41-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.42-dev-to-1.1.0.llpatch",
+      "from": "0.5.42-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1350924,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.42-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.43-dev-to-1.1.0.llpatch",
+      "from": "0.5.43-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1358450,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.43-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.44-dev-to-1.1.0.llpatch",
+      "from": "0.5.44-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1353488,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.44-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.45-dev-to-1.1.0.llpatch",
+      "from": "0.5.45-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1344406,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.45-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.46-dev-to-1.1.0.llpatch",
+      "from": "0.5.46-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1361737,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.46-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.47-dev-to-1.1.0.llpatch",
+      "from": "0.5.47-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1333634,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.47-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.48-dev-to-1.1.0.llpatch",
+      "from": "0.5.48-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1318119,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.48-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.49-dev-to-1.1.0.llpatch",
+      "from": "0.5.49-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1332968,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.49-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.50-dev-to-1.1.0.llpatch",
+      "from": "0.5.50-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1347517,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.50-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.51-dev-to-1.1.0.llpatch",
+      "from": "0.5.51-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1322579,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.51-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.52-dev-to-1.1.0.llpatch",
+      "from": "0.5.52-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1321849,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.52-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.53-dev-to-1.1.0.llpatch",
+      "from": "0.5.53-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1281433,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.53-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.54-dev-to-1.1.0.llpatch",
+      "from": "0.5.54-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1270375,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.54-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.55-dev-to-1.1.0.llpatch",
+      "from": "0.5.55-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1256727,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.55-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.56-dev-to-1.1.0.llpatch",
+      "from": "0.5.56-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1249815,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.56-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.57-dev-to-1.1.0.llpatch",
+      "from": "0.5.57-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1225341,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.57-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.58-dev-to-1.1.0.llpatch",
+      "from": "0.5.58-dev",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1190785,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.58-dev-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.59-dev-to-1.1.0.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.16",
-      "tag": "v1.0.16",
-      "size": 1088674,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.16/langlicai-lite-0.5.59-dev-to-1.0.16.llpatch"
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1211449,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-0.5.59-dev-to-1.1.0.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.16.llpatch",
+      "name": "langlicai-lite-1.0-to-1.1.0.llpatch",
       "from": "1.0",
-      "to": "1.0.16",
-      "tag": "v1.0.16",
-      "size": 1051802,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.16/langlicai-lite-1.0-to-1.0.16.llpatch"
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1190658,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0-to-1.1.0.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.14-to-1.0.16.llpatch",
+      "name": "langlicai-lite-1.0.1-to-1.1.0.llpatch",
+      "from": "1.0.1",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1115655,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.1-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.2-to-1.1.0.llpatch",
+      "from": "1.0.2",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1044266,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.2-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.3-to-1.1.0.llpatch",
+      "from": "1.0.3",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1103326,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.3-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.4-to-1.1.0.llpatch",
+      "from": "1.0.4",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1109231,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.4-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.5-to-1.1.0.llpatch",
+      "from": "1.0.5",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1071888,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.5-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.6-to-1.1.0.llpatch",
+      "from": "1.0.6",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1061264,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.6-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.7-to-1.1.0.llpatch",
+      "from": "1.0.7",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1047715,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.7-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.8-to-1.1.0.llpatch",
+      "from": "1.0.8",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1010325,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.8-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.9-to-1.1.0.llpatch",
+      "from": "1.0.9",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1009806,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.9-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.10-to-1.1.0.llpatch",
+      "from": "1.0.10",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1020843,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.10-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.11-to-1.1.0.llpatch",
+      "from": "1.0.11",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1016599,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.11-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.12-to-1.1.0.llpatch",
+      "from": "1.0.12",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1015098,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.12-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.13-to-1.1.0.llpatch",
+      "from": "1.0.13",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1015498,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.13-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.14-to-1.1.0.llpatch",
       "from": "1.0.14",
-      "to": "1.0.16",
-      "tag": "v1.0.16",
-      "size": 550402,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.16/langlicai-lite-1.0.14-to-1.0.16.llpatch"
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1029203,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.14-to-1.1.0.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.15-to-1.0.16.llpatch",
+      "name": "langlicai-lite-1.0.15-to-1.1.0.llpatch",
       "from": "1.0.15",
-      "to": "1.0.16",
-      "tag": "v1.0.16",
-      "size": 218003,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.16/langlicai-lite-1.0.15-to-1.0.16.llpatch"
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 981220,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.15-to-1.1.0.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.16-to-1.1.0.llpatch",
+      "from": "1.0.16",
+      "to": "1.1.0",
+      "tag": "v1.1.0",
+      "size": 1001343,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.0/langlicai-lite-1.0.16-to-1.1.0.llpatch"
     }
   ]
 }
