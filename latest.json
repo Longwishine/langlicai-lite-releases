@@ -1,11 +1,20 @@
 {
-  "latest": "1.0.6",
-  "tag": "v1.0.6",
+  "latest": "1.0.7",
+  "tag": "v1.0.7",
   "notes": [
-    "「历史更新日志」升级为醒目卡片并默认展开，打开即读本地缓存，仅点击检查时实时拉取更新",
-    "全新重绘「市场天气 / 全球天气 / 持仓天气」二级菜单：天气图标英雄卡、涨跌分布条、2×2 指标网格"
+    "热力图分享卡片升级为 9:16 竖版（1080×1920），多出来的高度全部留给热力图本身",
+    "优化「迁移与备份」二级菜单命名与分组，移除旧版「导入 Mac 走势」入口",
+    "精简增量更新弹窗顶部提示文案"
   ],
   "history": [
+    {
+      "version": "1.0.7",
+      "notes": [
+        "热力图分享卡片升级为 9:16 竖版（1080×1920），多出来的高度全部留给热力图本身",
+        "优化「迁移与备份」二级菜单命名与分组，移除旧版「导入 Mac 走势」入口",
+        "精简增量更新弹窗顶部提示文案"
+      ]
+    },
     {
       "version": "1.0.6",
       "notes": [
@@ -60,52 +69,52 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.6.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.7.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.6",
-      "tag": "v1.0.6",
-      "size": 1216426,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.6/langlicai-lite-0.5.26-dev-to-1.0.6.llpatch"
+      "to": "1.0.7",
+      "tag": "v1.0.7",
+      "size": 1253739,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-0.5.26-dev-to-1.0.7.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.55-dev-to-1.0.6.llpatch",
+      "name": "langlicai-lite-0.5.55-dev-to-1.0.7.llpatch",
       "from": "0.5.55-dev",
-      "to": "1.0.6",
-      "tag": "v1.0.6",
-      "size": 1094024,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.6/langlicai-lite-0.5.55-dev-to-1.0.6.llpatch"
+      "to": "1.0.7",
+      "tag": "v1.0.7",
+      "size": 1076935,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-0.5.55-dev-to-1.0.7.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.6.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.7.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.6",
-      "tag": "v1.0.6",
-      "size": 1038322,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.6/langlicai-lite-0.5.59-dev-to-1.0.6.llpatch"
+      "to": "1.0.7",
+      "tag": "v1.0.7",
+      "size": 1048426,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-0.5.59-dev-to-1.0.7.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.6.llpatch",
+      "name": "langlicai-lite-1.0-to-1.0.7.llpatch",
       "from": "1.0",
-      "to": "1.0.6",
-      "tag": "v1.0.6",
-      "size": 1004426,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.6/langlicai-lite-1.0-to-1.0.6.llpatch"
+      "to": "1.0.7",
+      "tag": "v1.0.7",
+      "size": 953058,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-1.0-to-1.0.7.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.4-to-1.0.6.llpatch",
-      "from": "1.0.4",
-      "to": "1.0.6",
-      "tag": "v1.0.6",
-      "size": 826728,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.6/langlicai-lite-1.0.4-to-1.0.6.llpatch"
-    },
-    {
-      "name": "langlicai-lite-1.0.5-to-1.0.6.llpatch",
+      "name": "langlicai-lite-1.0.5-to-1.0.7.llpatch",
       "from": "1.0.5",
-      "to": "1.0.6",
-      "tag": "v1.0.6",
-      "size": 555997,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.6/langlicai-lite-1.0.5-to-1.0.6.llpatch"
+      "to": "1.0.7",
+      "tag": "v1.0.7",
+      "size": 557855,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-1.0.5-to-1.0.7.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.6-to-1.0.7.llpatch",
+      "from": "1.0.6",
+      "to": "1.0.7",
+      "tag": "v1.0.7",
+      "size": 519091,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-1.0.6-to-1.0.7.llpatch"
     }
   ]
 }
