@@ -8,36 +8,36 @@
   ],
   "patches": [
     {
-      "name": "浪理财-Lite-0.5.26-dev-至-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-0.5.57-dev.llpatch",
       "from": "0.5.26-dev",
       "to": "0.5.57-dev",
       "tag": "v0.5.57-dev",
       "size": 1114875,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.26-dev-至-0.5.57-dev.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.26-dev-.-0.5.57-dev.llpatch"
     },
     {
-      "name": "浪理财-Lite-0.5.54-dev-至-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.54-dev-to-0.5.57-dev.llpatch",
       "from": "0.5.54-dev",
       "to": "0.5.57-dev",
       "tag": "v0.5.57-dev",
       "size": 875017,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.54-dev-至-0.5.57-dev.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.54-dev-.-0.5.57-dev.llpatch"
     },
     {
-      "name": "浪理财-Lite-0.5.55-dev-至-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.55-dev-to-0.5.57-dev.llpatch",
       "from": "0.5.55-dev",
       "to": "0.5.57-dev",
       "tag": "v0.5.57-dev",
       "size": 805543,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.55-dev-至-0.5.57-dev.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.55-dev-.-0.5.57-dev.llpatch"
     },
     {
-      "name": "浪理财-Lite-0.5.56-dev-至-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.56-dev-to-0.5.57-dev.llpatch",
       "from": "0.5.56-dev",
       "to": "0.5.57-dev",
       "tag": "v0.5.57-dev",
       "size": 389888,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.56-dev-至-0.5.57-dev.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.56-dev-.-0.5.57-dev.llpatch"
     }
   ]
 }
