@@ -1,43 +1,43 @@
 {
-  "latest": "0.5.57-dev",
-  "tag": "v0.5.57-dev",
+  "latest": "0.5.58-dev",
+  "tag": "v0.5.58-dev",
   "notes": [
-    "持仓界面交易时段图标移入每只美股个股卡片内，切回「盘中价」时自动隐藏",
-    "个股收益分享卡片右上角新增交易时段徽章（图标+文字），清晰标注夜盘/盘前/盘后/周末",
-    "更新检查强制穿透缓存（no-cache），确保第一时间检测到最新发布版本"
+    "一级 Tab 支持原生左右滑动快捷切换，自动兼容快讯内部频道切换与热力图缩放",
+    "增量更新全面改为应用内底部弹窗，视觉体验与整个 App 无缝统一",
+    "更新包统一使用纯英文直链文件名，彻底杜绝 GitHub 下载 404"
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-0.5.58-dev.llpatch",
       "from": "0.5.26-dev",
-      "to": "0.5.57-dev",
-      "tag": "v0.5.57-dev",
-      "size": 1114875,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.26-dev-.-0.5.57-dev.llpatch"
+      "to": "0.5.58-dev",
+      "tag": "v0.5.58-dev",
+      "size": 1162752,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.26-dev-to-0.5.58-dev.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.54-dev-to-0.5.57-dev.llpatch",
-      "from": "0.5.54-dev",
-      "to": "0.5.57-dev",
-      "tag": "v0.5.57-dev",
-      "size": 875017,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.54-dev-.-0.5.57-dev.llpatch"
-    },
-    {
-      "name": "langlicai-lite-0.5.55-dev-to-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.55-dev-to-0.5.58-dev.llpatch",
       "from": "0.5.55-dev",
-      "to": "0.5.57-dev",
-      "tag": "v0.5.57-dev",
-      "size": 805543,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.55-dev-.-0.5.57-dev.llpatch"
+      "to": "0.5.58-dev",
+      "tag": "v0.5.58-dev",
+      "size": 898175,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.55-dev-to-0.5.58-dev.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.56-dev-to-0.5.57-dev.llpatch",
+      "name": "langlicai-lite-0.5.56-dev-to-0.5.58-dev.llpatch",
       "from": "0.5.56-dev",
-      "to": "0.5.57-dev",
-      "tag": "v0.5.57-dev",
-      "size": 389888,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/-Lite-0.5.56-dev-.-0.5.57-dev.llpatch"
+      "to": "0.5.58-dev",
+      "tag": "v0.5.58-dev",
+      "size": 885627,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.56-dev-to-0.5.58-dev.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.57-dev-to-0.5.58-dev.llpatch",
+      "from": "0.5.57-dev",
+      "to": "0.5.58-dev",
+      "tag": "v0.5.58-dev",
+      "size": 856832,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.57-dev-to-0.5.58-dev.llpatch"
     }
   ]
 }
