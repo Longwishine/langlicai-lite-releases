@@ -1,11 +1,18 @@
 {
-  "latest": "1.1.9",
-  "tag": "v1.1.9",
+  "latest": "1.1.10",
+  "tag": "v1.1.10",
   "notes": [
-    "彻底采用「浏览器引擎优先」抓取东财股吧（参考 zcyeee/EastMoney_Crawler）：复用单个 Chromium WebView 加载 list,{code},f_1.html 并解析 DOM/article_list，告别裸连接 TLS 拦截",
-    "解除前 4 只标的限制，完整覆盖全部当前持仓标的，并保留单标的 10 分钟缓存与磁盘兜底"
+    "底部菜单调整为「总览 · 明细 · 市场 · 热力图 · 消息 · 数据」，并重绘「消息」（气泡）与「数据」（滑块设置）图标避免雷同",
+    "「论坛」加载等待界面新增旋转进度指示器与三段呼吸脉冲骨架屏动画"
   ],
   "history": [
+    {
+      "version": "1.1.10",
+      "notes": [
+        "底部菜单调整为「总览 · 明细 · 市场 · 热力图 · 消息 · 数据」，并重绘「消息」（气泡）与「数据」（滑块设置）图标避免雷同",
+        "「论坛」加载等待界面新增旋转进度指示器与三段呼吸脉冲骨架屏动画"
+      ]
+    },
     {
       "version": "1.1.9",
       "notes": [
@@ -216,28 +223,36 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-1.1.6-to-1.1.9.llpatch",
+      "name": "langlicai-lite-1.1.6-to-1.1.10.llpatch",
       "from": "1.1.6",
-      "to": "1.1.9",
-      "tag": "v1.1.9",
-      "size": 949017,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.9/langlicai-lite-1.1.6-to-1.1.9.llpatch"
+      "to": "1.1.10",
+      "tag": "v1.1.10",
+      "size": 967015,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.10/langlicai-lite-1.1.6-to-1.1.10.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.7-to-1.1.9.llpatch",
+      "name": "langlicai-lite-1.1.7-to-1.1.10.llpatch",
       "from": "1.1.7",
-      "to": "1.1.9",
-      "tag": "v1.1.9",
-      "size": 695920,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.9/langlicai-lite-1.1.7-to-1.1.9.llpatch"
+      "to": "1.1.10",
+      "tag": "v1.1.10",
+      "size": 703469,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.10/langlicai-lite-1.1.7-to-1.1.10.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.8-to-1.1.9.llpatch",
+      "name": "langlicai-lite-1.1.8-to-1.1.10.llpatch",
       "from": "1.1.8",
-      "to": "1.1.9",
-      "tag": "v1.1.9",
-      "size": 652405,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.9/langlicai-lite-1.1.8-to-1.1.9.llpatch"
+      "to": "1.1.10",
+      "tag": "v1.1.10",
+      "size": 720801,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.10/langlicai-lite-1.1.8-to-1.1.10.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.1.9-to-1.1.10.llpatch",
+      "from": "1.1.9",
+      "to": "1.1.10",
+      "tag": "v1.1.10",
+      "size": 458732,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.10/langlicai-lite-1.1.9-to-1.1.10.llpatch"
     }
   ]
 }
