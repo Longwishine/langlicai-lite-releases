@@ -1,57 +1,104 @@
 {
-  "latest": "1.0.4",
-  "tag": "v1.0.4",
+  "latest": "1.0.5",
+  "tag": "v1.0.5",
   "notes": [
-    "所有分享卡片中的持仓均价与现价统一保留两位小数"
+    "增量更新菜单新增可折叠「历史更新日志」",
+    "更新清单切换至 Release 直链附件（零 CDN 缓存延迟、免令牌无限额）"
+  ],
+  "history": [
+    {
+      "version": "1.0.5",
+      "notes": [
+        "增量更新菜单新增可折叠「历史更新日志」",
+        "更新清单切换至 Release 直链附件（零 CDN 缓存延迟、免令牌无限额）"
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "notes": [
+        "所有分享卡片的持仓均价与现价统一保留两位小数"
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "notes": [
+        "高级行情卡片升级权益卡样式（新增“● 生效中”胶囊与卡面水印光泽），副标题改为“24 · 7 行情”",
+        "常规盘中时段持仓卡片同样展示单个交易所 House 图标",
+        "修复 GitHub 自动更新兜底正则与 302 跨域名重定向剥离 Authorization 头"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "notes": [
+        "市场界面缩放地图贴合卡片上、左、右圆角边界，缩放视野更开阔"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "notes": [
+        "持仓明细将交易时段图标融入右侧切换控件（延长时段 / 方案 A 交易所图标，深色白 / 浅色黑）",
+        "高级行情卡片 PRO 徽章改为 VIP，副标题改为“24 · 7 交易”",
+        "切换高级行情新增“点点点点长——”递增波形强震动反馈"
+      ]
+    },
+    {
+      "version": "1.0",
+      "notes": [
+        "浪理财 Lite 1.0 正式版",
+        "环球市场指数分享卡片优化最新价与涨跌幅字号排版",
+        "热力图延长交易时段补齐兜底逻辑，与持仓页保持一致",
+        "异动解读默认展示英文原文，二级菜单支持按需翻译为中文"
+      ]
+    }
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.4.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.5.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.4",
-      "tag": "v1.0.4",
-      "size": 1203283,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.4/langlicai-lite-0.5.26-dev-to-1.0.4.llpatch"
+      "to": "1.0.5",
+      "tag": "v1.0.5",
+      "size": 1260752,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.5/langlicai-lite-0.5.26-dev-to-1.0.5.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.55-dev-to-1.0.4.llpatch",
+      "name": "langlicai-lite-0.5.55-dev-to-1.0.5.llpatch",
       "from": "0.5.55-dev",
-      "to": "1.0.4",
-      "tag": "v1.0.4",
-      "size": 1078079,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.4/langlicai-lite-0.5.55-dev-to-1.0.4.llpatch"
+      "to": "1.0.5",
+      "tag": "v1.0.5",
+      "size": 1075670,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.5/langlicai-lite-0.5.55-dev-to-1.0.5.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.4.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.5.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.4",
-      "tag": "v1.0.4",
-      "size": 1004784,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.4/langlicai-lite-0.5.59-dev-to-1.0.4.llpatch"
+      "to": "1.0.5",
+      "tag": "v1.0.5",
+      "size": 953674,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.5/langlicai-lite-0.5.59-dev-to-1.0.5.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.4.llpatch",
+      "name": "langlicai-lite-1.0-to-1.0.5.llpatch",
       "from": "1.0",
-      "to": "1.0.4",
-      "tag": "v1.0.4",
-      "size": 851440,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.4/langlicai-lite-1.0-to-1.0.4.llpatch"
+      "to": "1.0.5",
+      "tag": "v1.0.5",
+      "size": 981065,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.5/langlicai-lite-1.0-to-1.0.5.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.2-to-1.0.4.llpatch",
-      "from": "1.0.2",
-      "to": "1.0.4",
-      "tag": "v1.0.4",
-      "size": 587529,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.4/langlicai-lite-1.0.2-to-1.0.4.llpatch"
-    },
-    {
-      "name": "langlicai-lite-1.0.3-to-1.0.4.llpatch",
+      "name": "langlicai-lite-1.0.3-to-1.0.5.llpatch",
       "from": "1.0.3",
-      "to": "1.0.4",
-      "tag": "v1.0.4",
-      "size": 213814,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.4/langlicai-lite-1.0.3-to-1.0.4.llpatch"
+      "to": "1.0.5",
+      "tag": "v1.0.5",
+      "size": 800023,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.5/langlicai-lite-1.0.3-to-1.0.5.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.4-to-1.0.5.llpatch",
+      "from": "1.0.4",
+      "to": "1.0.5",
+      "tag": "v1.0.5",
+      "size": 776123,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.5/langlicai-lite-1.0.4-to-1.0.5.llpatch"
     }
   ]
 }
