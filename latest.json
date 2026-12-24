@@ -1,43 +1,44 @@
 {
-  "latest": "0.5.58-dev",
-  "tag": "v0.5.58-dev",
+  "latest": "0.5.59-dev",
+  "tag": "v0.5.59-dev",
   "notes": [
-    "一级 Tab 支持原生左右滑动快捷切换，自动兼容快讯内部频道切换与热力图缩放",
-    "增量更新全面改为应用内底部弹窗，视觉体验与整个 App 无缝统一",
-    "更新包统一使用纯英文直链文件名，彻底杜绝 GitHub 下载 404"
+    "环球市场指数分享卡片新增平面几何国旗图标（无 Emoji，高清矢量绘制）",
+    "一级 Tab 支持原生左右滑动快捷切换，自动兼容快讯内部频道滑动与热力图缩放",
+    "增量更新改为应用内底部弹窗，视觉体验无缝统一",
+    "更新包统一采用纯英文文件名直链，彻底杜绝 GitHub 下载 404"
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-0.5.58-dev.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-0.5.59-dev.llpatch",
       "from": "0.5.26-dev",
-      "to": "0.5.58-dev",
-      "tag": "v0.5.58-dev",
-      "size": 1162752,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.26-dev-to-0.5.58-dev.llpatch"
+      "to": "0.5.59-dev",
+      "tag": "v0.5.59-dev",
+      "size": 1191277,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.59-dev/langlicai-lite-0.5.26-dev-to-0.5.59-dev.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.55-dev-to-0.5.58-dev.llpatch",
-      "from": "0.5.55-dev",
-      "to": "0.5.58-dev",
-      "tag": "v0.5.58-dev",
-      "size": 898175,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.55-dev-to-0.5.58-dev.llpatch"
-    },
-    {
-      "name": "langlicai-lite-0.5.56-dev-to-0.5.58-dev.llpatch",
+      "name": "langlicai-lite-0.5.56-dev-to-0.5.59-dev.llpatch",
       "from": "0.5.56-dev",
-      "to": "0.5.58-dev",
-      "tag": "v0.5.58-dev",
-      "size": 885627,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.56-dev-to-0.5.58-dev.llpatch"
+      "to": "0.5.59-dev",
+      "tag": "v0.5.59-dev",
+      "size": 899594,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.59-dev/langlicai-lite-0.5.56-dev-to-0.5.59-dev.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.57-dev-to-0.5.58-dev.llpatch",
+      "name": "langlicai-lite-0.5.57-dev-to-0.5.59-dev.llpatch",
       "from": "0.5.57-dev",
-      "to": "0.5.58-dev",
-      "tag": "v0.5.58-dev",
-      "size": 856832,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.58-dev/langlicai-lite-0.5.57-dev-to-0.5.58-dev.llpatch"
+      "to": "0.5.59-dev",
+      "tag": "v0.5.59-dev",
+      "size": 873368,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.59-dev/langlicai-lite-0.5.57-dev-to-0.5.59-dev.llpatch"
+    },
+    {
+      "name": "langlicai-lite-0.5.58-dev-to-0.5.59-dev.llpatch",
+      "from": "0.5.58-dev",
+      "to": "0.5.59-dev",
+      "tag": "v0.5.59-dev",
+      "size": 319240,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.59-dev/langlicai-lite-0.5.58-dev-to-0.5.59-dev.llpatch"
     }
   ]
 }
