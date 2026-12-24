@@ -1,10 +1,18 @@
 {
-  "latest": "1.0.13",
-  "tag": "v1.0.13",
+  "latest": "1.0.14",
+  "tag": "v1.0.14",
   "notes": [
-    "重绘个股分享卡片 3D 金属徽章：薄侧壁精铸齿纹、自然微倾角（Logo 与硬币同平面不再错位）、多级倒角与柔和椭圆投影"
+    "高级行情卡片「生效中」与右上角选中对勾合并为单一胶囊状态",
+    "个股分享卡片 3D 金属徽章强度减弱 50%：更薄侧壁、更柔高光与更克制的立体倾角"
   ],
   "history": [
+    {
+      "version": "1.0.14",
+      "notes": [
+        "高级行情卡片「生效中」与右上角选中对勾合并为单一胶囊状态",
+        "个股分享卡片 3D 金属徽章强度减弱 50%：更薄侧壁、更柔高光与更克制的立体倾角"
+      ]
+    },
     {
       "version": "1.0.13",
       "notes": [
@@ -110,44 +118,44 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.13.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.14.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.13",
-      "tag": "v1.0.13",
-      "size": 1256283,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.13/langlicai-lite-0.5.26-dev-to-1.0.13.llpatch"
+      "to": "1.0.14",
+      "tag": "v1.0.14",
+      "size": 1259459,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.14/langlicai-lite-0.5.26-dev-to-1.0.14.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.13.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.14.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.13",
-      "tag": "v1.0.13",
-      "size": 1040634,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.13/langlicai-lite-0.5.59-dev-to-1.0.13.llpatch"
+      "to": "1.0.14",
+      "tag": "v1.0.14",
+      "size": 1096338,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.14/langlicai-lite-0.5.59-dev-to-1.0.14.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.13.llpatch",
+      "name": "langlicai-lite-1.0-to-1.0.14.llpatch",
       "from": "1.0",
-      "to": "1.0.13",
-      "tag": "v1.0.13",
-      "size": 1050470,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.13/langlicai-lite-1.0-to-1.0.13.llpatch"
+      "to": "1.0.14",
+      "tag": "v1.0.14",
+      "size": 1039301,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.14/langlicai-lite-1.0-to-1.0.14.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.11-to-1.0.13.llpatch",
-      "from": "1.0.11",
-      "to": "1.0.13",
-      "tag": "v1.0.13",
-      "size": 514361,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.13/langlicai-lite-1.0.11-to-1.0.13.llpatch"
-    },
-    {
-      "name": "langlicai-lite-1.0.12-to-1.0.13.llpatch",
+      "name": "langlicai-lite-1.0.12-to-1.0.14.llpatch",
       "from": "1.0.12",
-      "to": "1.0.13",
-      "tag": "v1.0.13",
-      "size": 216454,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.13/langlicai-lite-1.0.12-to-1.0.13.llpatch"
+      "to": "1.0.14",
+      "tag": "v1.0.14",
+      "size": 348438,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.14/langlicai-lite-1.0.12-to-1.0.14.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.13-to-1.0.14.llpatch",
+      "from": "1.0.13",
+      "to": "1.0.14",
+      "tag": "v1.0.14",
+      "size": 285514,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.14/langlicai-lite-1.0.13-to-1.0.14.llpatch"
     }
   ]
 }
