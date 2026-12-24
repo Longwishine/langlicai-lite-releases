@@ -1,52 +1,43 @@
 {
-  "latest": "1.0",
-  "tag": "v1.0",
+  "latest": "1.0.1",
+  "tag": "v1.0.1",
   "notes": [
-    "浪理财 Lite 1.0 正式版",
-    "环球市场指数分享卡片优化最新价与涨跌幅字号排版",
-    "热力图延长交易时段补齐兜底逻辑，与持仓页保持一致",
-    "异动解读默认展示英文原文，二级菜单支持按需翻译为中文"
+    "持仓明细将交易时段图标融入右侧切换控件（延长时段 / 交易所图标，深色白 / 浅色黑）",
+    "高级行情卡片 PRO 徽章改为 VIP，副标题改为“24 · 7 交易”",
+    "切换高级行情新增“点点点点长——”递增波形震感反馈"
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.1.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0",
-      "tag": "v1.0",
-      "size": 1181084,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.26-dev-to-1.0.llpatch"
+      "to": "1.0.1",
+      "tag": "v1.0.1",
+      "size": 1259129,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.1/langlicai-lite-0.5.26-dev-to-1.0.1.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.55-dev-to-1.0.llpatch",
+      "name": "langlicai-lite-0.5.55-dev-to-1.0.1.llpatch",
       "from": "0.5.55-dev",
-      "to": "1.0",
-      "tag": "v1.0",
-      "size": 936957,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.55-dev-to-1.0.llpatch"
+      "to": "1.0.1",
+      "tag": "v1.0.1",
+      "size": 1056726,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.1/langlicai-lite-0.5.55-dev-to-1.0.1.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.57-dev-to-1.0.llpatch",
-      "from": "0.5.57-dev",
-      "to": "1.0",
-      "tag": "v1.0",
-      "size": 928403,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.57-dev-to-1.0.llpatch"
-    },
-    {
-      "name": "langlicai-lite-0.5.58-dev-to-1.0.llpatch",
-      "from": "0.5.58-dev",
-      "to": "1.0",
-      "tag": "v1.0",
-      "size": 702947,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.58-dev-to-1.0.llpatch"
-    },
-    {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.1.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0",
-      "tag": "v1.0",
-      "size": 733574,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.59-dev-to-1.0.llpatch"
+      "to": "1.0.1",
+      "tag": "v1.0.1",
+      "size": 973971,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.1/langlicai-lite-0.5.59-dev-to-1.0.1.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0-to-1.0.1.llpatch",
+      "from": "1.0",
+      "to": "1.0.1",
+      "tag": "v1.0.1",
+      "size": 939368,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.1/langlicai-lite-1.0-to-1.0.1.llpatch"
     }
   ]
 }
