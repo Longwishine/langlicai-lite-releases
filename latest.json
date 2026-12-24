@@ -1,12 +1,20 @@
 {
-  "latest": "1.0.7",
-  "tag": "v1.0.7",
+  "latest": "1.0.8",
+  "tag": "v1.0.8",
   "notes": [
-    "热力图分享卡片升级为 9:16 竖版（1080×1920），多出来的高度全部留给热力图本身",
-    "优化「迁移与备份」二级菜单命名与分组，移除旧版「导入 Mac 走势」入口",
-    "精简增量更新弹窗顶部提示文案"
+    "市场界面「市场天气 / 全球天气」下方新增实时美东交易时钟卡片",
+    "左侧模拟指针表盘 + 等宽数字美东时间（自动区分 EST / EDT）",
+    "右侧展示当前交易时段图标与名称、时段进度条及下一时段精确倒计时"
   ],
   "history": [
+    {
+      "version": "1.0.8",
+      "notes": [
+        "市场界面「市场天气 / 全球天气」下方新增实时美东交易时钟卡片",
+        "左侧模拟指针表盘 + 等宽数字美东时间（自动区分 EST / EDT）",
+        "右侧展示当前交易时段图标与名称、时段进度条及下一时段精确倒计时"
+      ]
+    },
     {
       "version": "1.0.7",
       "notes": [
@@ -69,52 +77,52 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-0.5.26-dev-to-1.0.7.llpatch",
+      "name": "langlicai-lite-0.5.26-dev-to-1.0.8.llpatch",
       "from": "0.5.26-dev",
-      "to": "1.0.7",
-      "tag": "v1.0.7",
-      "size": 1253739,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-0.5.26-dev-to-1.0.7.llpatch"
+      "to": "1.0.8",
+      "tag": "v1.0.8",
+      "size": 1283930,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-0.5.26-dev-to-1.0.8.llpatch"
     },
     {
-      "name": "langlicai-lite-0.5.55-dev-to-1.0.7.llpatch",
-      "from": "0.5.55-dev",
-      "to": "1.0.7",
-      "tag": "v1.0.7",
-      "size": 1076935,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-0.5.55-dev-to-1.0.7.llpatch"
-    },
-    {
-      "name": "langlicai-lite-0.5.59-dev-to-1.0.7.llpatch",
+      "name": "langlicai-lite-0.5.59-dev-to-1.0.8.llpatch",
       "from": "0.5.59-dev",
-      "to": "1.0.7",
-      "tag": "v1.0.7",
-      "size": 1048426,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-0.5.59-dev-to-1.0.7.llpatch"
+      "to": "1.0.8",
+      "tag": "v1.0.8",
+      "size": 1002668,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-0.5.59-dev-to-1.0.8.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0-to-1.0.7.llpatch",
+      "name": "langlicai-lite-1.0-to-1.0.8.llpatch",
       "from": "1.0",
-      "to": "1.0.7",
-      "tag": "v1.0.7",
-      "size": 953058,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-1.0-to-1.0.7.llpatch"
+      "to": "1.0.8",
+      "tag": "v1.0.8",
+      "size": 1032895,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0-to-1.0.8.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.5-to-1.0.7.llpatch",
+      "name": "langlicai-lite-1.0.5-to-1.0.8.llpatch",
       "from": "1.0.5",
-      "to": "1.0.7",
-      "tag": "v1.0.7",
-      "size": 557855,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-1.0.5-to-1.0.7.llpatch"
+      "to": "1.0.8",
+      "tag": "v1.0.8",
+      "size": 813534,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0.5-to-1.0.8.llpatch"
     },
     {
-      "name": "langlicai-lite-1.0.6-to-1.0.7.llpatch",
+      "name": "langlicai-lite-1.0.6-to-1.0.8.llpatch",
       "from": "1.0.6",
-      "to": "1.0.7",
-      "tag": "v1.0.7",
-      "size": 519091,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.7/langlicai-lite-1.0.6-to-1.0.7.llpatch"
+      "to": "1.0.8",
+      "tag": "v1.0.8",
+      "size": 830777,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0.6-to-1.0.8.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.0.7-to-1.0.8.llpatch",
+      "from": "1.0.7",
+      "to": "1.0.8",
+      "tag": "v1.0.8",
+      "size": 812108,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0.8/langlicai-lite-1.0.7-to-1.0.8.llpatch"
     }
   ]
 }
