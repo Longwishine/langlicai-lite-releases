@@ -1,12 +1,20 @@
 {
-  "latest": "1.1.5",
-  "tag": "v1.1.5",
+  "latest": "1.1.6",
+  "tag": "v1.1.6",
   "notes": [
-    "修复东财股吧在手机端因并发过高触发 TLS 超时导致无内容的问题（改为单线程温和间隔抓取 + 分页与 HTML 双重兜底解析）",
-    "移除新浪股吧服务与对应状态监控卡片，聚焦高可用东方财富股吧并保留单标的本地磁盘兜底缓存",
-    "修复浅色模式启动图标未跟随切换的问题：切换别名时改为先启用目标别名、再禁用旧别名"
+    "借鉴开源社区（PhoneBox 等）东财防限流方案：仅在切换到「论坛」时按需触发独立线程抓取，聚焦前 4 大核心持仓，配合 1.2s 间隔、10 分钟缓存与 5 分钟失败冷却",
+    "关闭连接复用（Connection: close）避免东财 CDN 长连接挂起，并支持 6 字符以上实质观点准入过滤",
+    "当东财股吧暂时限流且无缓存时，明确展示限流提示与重试入口"
   ],
   "history": [
+    {
+      "version": "1.1.6",
+      "notes": [
+        "借鉴开源社区（PhoneBox 等）东财防限流方案：仅在切换到「论坛」时按需触发独立线程抓取，聚焦前 4 大核心持仓，配合 1.2s 间隔、10 分钟缓存与 5 分钟失败冷却",
+        "关闭连接复用（Connection: close）避免东财 CDN 长连接挂起，并支持 6 字符以上实质观点准入过滤",
+        "当东财股吧暂时限流且无缓存时，明确展示限流提示与重试入口"
+      ]
+    },
     {
       "version": "1.1.5",
       "notes": [
@@ -186,44 +194,52 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-1.1.0-to-1.1.5.llpatch",
+      "name": "langlicai-lite-1.1.0-to-1.1.6.llpatch",
       "from": "1.1.0",
-      "to": "1.1.5",
-      "tag": "v1.1.5",
-      "size": 1426719,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.5/langlicai-lite-1.1.0-to-1.1.5.llpatch"
+      "to": "1.1.6",
+      "tag": "v1.1.6",
+      "size": 1414186,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.0-to-1.1.6.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.1-to-1.1.5.llpatch",
+      "name": "langlicai-lite-1.1.1-to-1.1.6.llpatch",
       "from": "1.1.1",
-      "to": "1.1.5",
-      "tag": "v1.1.5",
-      "size": 1020360,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.5/langlicai-lite-1.1.1-to-1.1.5.llpatch"
+      "to": "1.1.6",
+      "tag": "v1.1.6",
+      "size": 1012043,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.1-to-1.1.6.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.2-to-1.1.5.llpatch",
+      "name": "langlicai-lite-1.1.2-to-1.1.6.llpatch",
       "from": "1.1.2",
-      "to": "1.1.5",
-      "tag": "v1.1.5",
-      "size": 918590,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.5/langlicai-lite-1.1.2-to-1.1.5.llpatch"
+      "to": "1.1.6",
+      "tag": "v1.1.6",
+      "size": 920062,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.2-to-1.1.6.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.3-to-1.1.5.llpatch",
+      "name": "langlicai-lite-1.1.3-to-1.1.6.llpatch",
       "from": "1.1.3",
-      "to": "1.1.5",
-      "tag": "v1.1.5",
-      "size": 710739,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.5/langlicai-lite-1.1.3-to-1.1.5.llpatch"
+      "to": "1.1.6",
+      "tag": "v1.1.6",
+      "size": 754218,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.3-to-1.1.6.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.4-to-1.1.5.llpatch",
+      "name": "langlicai-lite-1.1.4-to-1.1.6.llpatch",
       "from": "1.1.4",
-      "to": "1.1.5",
-      "tag": "v1.1.5",
-      "size": 752964,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.5/langlicai-lite-1.1.4-to-1.1.5.llpatch"
+      "to": "1.1.6",
+      "tag": "v1.1.6",
+      "size": 718136,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.4-to-1.1.6.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.1.5-to-1.1.6.llpatch",
+      "from": "1.1.5",
+      "to": "1.1.6",
+      "tag": "v1.1.6",
+      "size": 381034,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.5-to-1.1.6.llpatch"
     }
   ]
 }
