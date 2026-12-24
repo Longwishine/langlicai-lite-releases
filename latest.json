@@ -1,44 +1,43 @@
 {
-  "latest": "0.5.56-dev",
-  "tag": "v0.5.56-dev",
+  "latest": "0.5.57-dev",
+  "tag": "v0.5.57-dev",
   "notes": [
-    "新增启动时静默检查更新：有新版才弹出升级卡片，无新版或离线零打扰",
-    "全新深浅双模式升级弹窗，清晰展示版本号跃迁、包体积与本次升级亮点",
-    "点击「立即更新」直达下载并自动校验签名，无缝拉起系统安装",
-    "基于 latest.json 公开免令牌通道，彻底告别 GitHub API 403 限流"
+    "持仓界面交易时段图标移入每只美股个股卡片内，切回「盘中价」时自动隐藏",
+    "个股收益分享卡片右上角新增交易时段徽章（图标+文字），清晰标注夜盘/盘前/盘后/周末",
+    "更新检查强制穿透缓存（no-cache），确保第一时间检测到最新发布版本"
   ],
   "patches": [
     {
-      "name": "浪理财-Lite-0.5.26-dev-至-0.5.56-dev.llpatch",
+      "name": "浪理财-Lite-0.5.26-dev-至-0.5.57-dev.llpatch",
       "from": "0.5.26-dev",
-      "to": "0.5.56-dev",
-      "tag": "v0.5.56-dev",
-      "size": 1118202,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.56-dev/浪理财-Lite-0.5.26-dev-至-0.5.56-dev.llpatch"
+      "to": "0.5.57-dev",
+      "tag": "v0.5.57-dev",
+      "size": 1114875,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.26-dev-至-0.5.57-dev.llpatch"
     },
     {
-      "name": "浪理财-Lite-0.5.53-dev-至-0.5.56-dev.llpatch",
-      "from": "0.5.53-dev",
-      "to": "0.5.56-dev",
-      "tag": "v0.5.56-dev",
-      "size": 848153,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.56-dev/浪理财-Lite-0.5.53-dev-至-0.5.56-dev.llpatch"
-    },
-    {
-      "name": "浪理财-Lite-0.5.54-dev-至-0.5.56-dev.llpatch",
+      "name": "浪理财-Lite-0.5.54-dev-至-0.5.57-dev.llpatch",
       "from": "0.5.54-dev",
-      "to": "0.5.56-dev",
-      "tag": "v0.5.56-dev",
-      "size": 860437,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.56-dev/浪理财-Lite-0.5.54-dev-至-0.5.56-dev.llpatch"
+      "to": "0.5.57-dev",
+      "tag": "v0.5.57-dev",
+      "size": 875017,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.54-dev-至-0.5.57-dev.llpatch"
     },
     {
-      "name": "浪理财-Lite-0.5.55-dev-至-0.5.56-dev.llpatch",
+      "name": "浪理财-Lite-0.5.55-dev-至-0.5.57-dev.llpatch",
       "from": "0.5.55-dev",
-      "to": "0.5.56-dev",
-      "tag": "v0.5.56-dev",
-      "size": 788502,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.56-dev/浪理财-Lite-0.5.55-dev-至-0.5.56-dev.llpatch"
+      "to": "0.5.57-dev",
+      "tag": "v0.5.57-dev",
+      "size": 805543,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.55-dev-至-0.5.57-dev.llpatch"
+    },
+    {
+      "name": "浪理财-Lite-0.5.56-dev-至-0.5.57-dev.llpatch",
+      "from": "0.5.56-dev",
+      "to": "0.5.57-dev",
+      "tag": "v0.5.57-dev",
+      "size": 389888,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v0.5.57-dev/浪理财-Lite-0.5.56-dev-至-0.5.57-dev.llpatch"
     }
   ]
 }
