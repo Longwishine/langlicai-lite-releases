@@ -17,6 +17,14 @@
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.26-dev-to-1.0.llpatch"
     },
     {
+      "name": "langlicai-lite-0.5.55-dev-to-1.0.llpatch",
+      "from": "0.5.55-dev",
+      "to": "1.0",
+      "tag": "v1.0",
+      "size": 936957,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.0/langlicai-lite-0.5.55-dev-to-1.0.llpatch"
+    },
+    {
       "name": "langlicai-lite-0.5.57-dev-to-1.0.llpatch",
       "from": "0.5.57-dev",
       "to": "1.0",
