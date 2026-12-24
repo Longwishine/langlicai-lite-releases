@@ -1,13 +1,22 @@
 {
-  "latest": "1.1.3",
-  "tag": "v1.1.3",
+  "latest": "1.1.4",
+  "tag": "v1.1.4",
   "notes": [
-    "「财经快讯」Tab 改名为「消息」，并在「全部新闻」与「收藏」之间新增「论坛」栏目",
-    "「论坛」定向抓取当前持仓标的的东方财富股吧（最新+热帖）、新浪股吧（A股）与腾讯自选股讨论，经去水贴/去重清洗后按时间倒序聚合，并绑定个股 Icon Badge",
-    "新增本机点赞（心形按钮），点赞内容自动加入「收藏」并本地持久化保留",
-    "「数据」Tab 底部新增 Google Sans 排版页脚（Co-Engineered with OpenAI and Gemini / Langlicai Finance Terminal 2026-2027 ©）"
+    "腾讯自选股持仓个股观点并入「消息」新闻线，并同步接入「数据状态看板」",
+    "「论坛」修复东财股吧刷新偶发清空问题（新增本地磁盘兜底缓存与低并发防限流）",
+    "「论坛」东财准入规则升级：过滤仅含标的名称或 $代码$ 的无实质水贴，确保每条讨论均有实际观点内容",
+    "「数据状态看板」新增腾讯自选股、东方财富股吧、新浪股吧监控卡片"
   ],
   "history": [
+    {
+      "version": "1.1.4",
+      "notes": [
+        "腾讯自选股持仓个股观点并入「消息」新闻线，并同步接入「数据状态看板」",
+        "「论坛」修复东财股吧刷新偶发清空问题（新增本地磁盘兜底缓存与低并发防限流）",
+        "「论坛」东财准入规则升级：过滤仅含标的名称或 $代码$ 的无实质水贴，确保每条讨论均有实际观点内容",
+        "「数据状态看板」新增腾讯自选股、东方财富股吧、新浪股吧监控卡片"
+      ]
+    },
     {
       "version": "1.1.3",
       "notes": [
@@ -170,28 +179,36 @@
   ],
   "patches": [
     {
-      "name": "langlicai-lite-1.1.0-to-1.1.3.llpatch",
+      "name": "langlicai-lite-1.1.0-to-1.1.4.llpatch",
       "from": "1.1.0",
-      "to": "1.1.3",
-      "tag": "v1.1.3",
-      "size": 1380887,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.3/langlicai-lite-1.1.0-to-1.1.3.llpatch"
+      "to": "1.1.4",
+      "tag": "v1.1.4",
+      "size": 1424849,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.4/langlicai-lite-1.1.0-to-1.1.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.1-to-1.1.3.llpatch",
+      "name": "langlicai-lite-1.1.1-to-1.1.4.llpatch",
       "from": "1.1.1",
-      "to": "1.1.3",
-      "tag": "v1.1.3",
-      "size": 1003581,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.3/langlicai-lite-1.1.1-to-1.1.3.llpatch"
+      "to": "1.1.4",
+      "tag": "v1.1.4",
+      "size": 1014969,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.4/langlicai-lite-1.1.1-to-1.1.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.2-to-1.1.3.llpatch",
+      "name": "langlicai-lite-1.1.2-to-1.1.4.llpatch",
       "from": "1.1.2",
-      "to": "1.1.3",
-      "tag": "v1.1.3",
-      "size": 918474,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.3/langlicai-lite-1.1.2-to-1.1.3.llpatch"
+      "to": "1.1.4",
+      "tag": "v1.1.4",
+      "size": 937655,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.4/langlicai-lite-1.1.2-to-1.1.4.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.1.3-to-1.1.4.llpatch",
+      "from": "1.1.3",
+      "to": "1.1.4",
+      "tag": "v1.1.4",
+      "size": 850611,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.4/langlicai-lite-1.1.3-to-1.1.4.llpatch"
     }
   ]
 }
