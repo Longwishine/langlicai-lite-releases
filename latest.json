@@ -252,10 +252,10 @@
     }
   ],
   "full": {
-    "name": "浪理财-Lite-1.2.0-完整包.apk",
+    "name": "langlicai-lite-1.2.0.apk",
     "size": 53031555,
     "sha256": "56721a8bffc2ee1d7a48909bb89e9dfbd9f619ae684ed91e432c7ad5cad24bb6",
-    "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.0/%E6%B5%AA%E7%90%86%E8%B4%A2-Lite-1.2.0-%E5%AE%8C%E6%95%B4%E5%8C%85.apk"
+    "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.0/langlicai-lite-1.2.0.apk"
   },
   "patches": [
     {
