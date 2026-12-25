@@ -1,12 +1,22 @@
 {
-  "latest": "1.2.10",
-  "tag": "v1.2.10",
+  "latest": "1.2.11",
+  "tag": "v1.2.11",
   "notes": [
-    "【默认自动展示中文译文 & 可逆切换原文】「原文」栏目与热力图「Finviz 异动解读」均默认自动译为中文并优先展示译文；重绘「文 / A」按钮激活态反色圆角徽标，点击即可取消翻译并切回英文原文（Finviz 详情页顶部提供「取消翻译 / 译为中文」胶囊切换控件）",
-    "【新闻与讨论本地永久存储】新增独立 SQLite 归档库 `feed-archive.db`，已拉取的「原文」外媒文章与「论坛」各持仓历史讨论永久保存在本机（自动迁移旧缓存、不再按 30 天或条数截断，仅主动清空时删除）",
-    "【下拉刷新手感与首次加载骨架屏优化】重构 PullRefreshView 阻尼曲线、空白区跟手拖动与居中提示文字排版，同时为所有栏目的首次空加载恢复柔和三卡片脉动骨架屏动画，并放开「原文」10 分钟自动到期刷新"
+    "【「外媒」频道全面扩容（30 家活跃源 · 单轮实测 1,270+ 篇）】原「原文」更名为「外媒」、原「新闻」更名为「快讯」，新增彭博社、金融时报、Barron's 巴伦周刊、CNBC、纽约时报、经济学人、南华早报、日经亚洲、美联社、福布斯、财富、卫报、IBD、TechCrunch、Wired、MIT科技评论、Investing.com、亚洲新闻台 CNA、CBS财经、NPR商业、天空新闻、德国之声 DW、France24、海峡时报等通道",
+    "【「外媒」非阻塞 3 秒浮层提示】每次进入「外媒」栏目时在底部展示带地球与翻译矢量图标的浮层提示窗，说明聚合境外媒体来源、海外网络要求及标题简体中文自动翻译，全程不拦截滑动与点击，约 3 秒自动渐隐消失",
+    "【「市场消息」双击快速回顶刷新】在「关注 / 快讯 / 外媒 / 论坛 / 收藏」浏览下滑中，双击底部「市场消息」Tab 即可快速平滑上滑至最上方并自动触发一次下拉刷新",
+    "【「关注」接入外媒命中 & 论坛气泡精简】「外媒」文章命中持仓标的或关注词时同步进入「关注」栏目（并修正常见中英文混合标题误判，保持默认简体中文翻译与「文 / A」切换）；论坛气泡移除左上角「东财股吧」字样及时间戳（保留左下角发布时间）；1.2.9 以前旧版本将先经 v1.2.10 过渡再升级至最新"
   ],
   "history": [
+    {
+      "version": "1.2.11",
+      "notes": [
+        "【「外媒」频道全面扩容（30 家活跃源 · 单轮实测 1,270+ 篇）】原「原文」更名为「外媒」、原「新闻」更名为「快讯」，新增彭博社、金融时报、Barron's 巴伦周刊、CNBC、纽约时报、经济学人、南华早报、日经亚洲、美联社、福布斯、财富、卫报、IBD、TechCrunch、Wired、MIT科技评论、Investing.com、亚洲新闻台 CNA、CBS财经、NPR商业、天空新闻、德国之声 DW、France24、海峡时报等通道",
+        "【「外媒」非阻塞 3 秒浮层提示】每次进入「外媒」栏目时在底部展示带地球与翻译矢量图标的浮层提示窗，说明聚合境外媒体来源、海外网络要求及标题简体中文自动翻译，全程不拦截滑动与点击，约 3 秒自动渐隐消失",
+        "【「市场消息」双击快速回顶刷新】在「关注 / 快讯 / 外媒 / 论坛 / 收藏」浏览下滑中，双击底部「市场消息」Tab 即可快速平滑上滑至最上方并自动触发一次下拉刷新",
+        "【「关注」接入外媒命中 & 论坛气泡精简】「外媒」文章命中持仓标的或关注词时同步进入「关注」栏目（并修正常见中英文混合标题误判，保持默认简体中文翻译与「文 / A」切换）；论坛气泡移除左上角「东财股吧」字样及时间戳（保留左下角发布时间）；1.2.9 以前旧版本将先经 v1.2.10 过渡再升级至最新"
+      ]
+    },
     {
       "version": "1.2.10",
       "notes": [
@@ -321,12 +331,6 @@
       ]
     }
   ],
-  "full": {
-    "name": "langlicai-lite-1.2.10.apk",
-    "size": 53141391,
-    "sha256": "5753d135a722a4652af0fda55c6ec828bfd2b6ad05be5b0c4f0ff74e13b77eb7",
-    "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.10.apk"
-  },
   "patches": [
     {
       "name": "langlicai-lite-1.1.6-to-1.2.10.llpatch",
@@ -334,7 +338,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1452371,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.6-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.6-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.1.7-to-1.2.10.llpatch",
@@ -342,7 +349,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1275233,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.7-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.7-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.1.8-to-1.2.10.llpatch",
@@ -350,7 +360,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1312298,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.8-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.8-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.1.9-to-1.2.10.llpatch",
@@ -358,7 +371,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1292981,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.9-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.9-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.1.10-to-1.2.10.llpatch",
@@ -366,7 +382,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1260162,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.10-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.10-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.1.11-to-1.2.10.llpatch",
@@ -374,7 +393,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1425720,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.11-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.11-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.1.12-to-1.2.10.llpatch",
@@ -382,7 +404,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1228552,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.12-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.12-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.0-to-1.2.10.llpatch",
@@ -390,7 +415,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1152991,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.0-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.0-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.1-to-1.2.10.llpatch",
@@ -398,7 +426,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1163300,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.1-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.1-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.2-to-1.2.10.llpatch",
@@ -406,7 +437,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1097208,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.2-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.2-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.3-to-1.2.10.llpatch",
@@ -414,7 +448,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1057934,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.3-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.3-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.4-to-1.2.10.llpatch",
@@ -422,7 +459,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1079958,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.4-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.4-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.5-to-1.2.10.llpatch",
@@ -430,7 +470,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1081439,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.5-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.5-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.6-to-1.2.10.llpatch",
@@ -438,7 +481,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1027694,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.6-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.6-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.7-to-1.2.10.llpatch",
@@ -446,7 +492,10 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1067185,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.7-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.7-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
       "name": "langlicai-lite-1.2.8-to-1.2.10.llpatch",
@@ -454,15 +503,26 @@
       "to": "1.2.10",
       "tag": "v1.2.10",
       "size": 1015057,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.8-to-1.2.10.llpatch"
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.8-to-1.2.10.llpatch",
+      "notes": [
+        "【分步过渡升级至 1.2.10】历史版本已不再直接构建跨大版本增量包，请先应用本过渡补丁升至 1.2.10，完成后再点一次检查更新即可直达 1.2.11"
+      ]
     },
     {
-      "name": "langlicai-lite-1.2.9-to-1.2.10.llpatch",
+      "name": "langlicai-lite-1.2.9-to-1.2.11.llpatch",
       "from": "1.2.9",
-      "to": "1.2.10",
-      "tag": "v1.2.10",
-      "size": 907544,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.9-to-1.2.10.llpatch"
+      "to": "1.2.11",
+      "tag": "v1.2.11",
+      "size": 1078790,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.11/langlicai-lite-1.2.9-to-1.2.11.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.2.10-to-1.2.11.llpatch",
+      "from": "1.2.10",
+      "to": "1.2.11",
+      "tag": "v1.2.11",
+      "size": 1077517,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.11/langlicai-lite-1.2.10-to-1.2.11.llpatch"
     }
   ]
 }
