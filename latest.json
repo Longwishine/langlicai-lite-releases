@@ -1,12 +1,18 @@
 {
-  "latest": "1.2.3",
-  "tag": "v1.2.3",
+  "latest": "1.2.4",
+  "tag": "v1.2.4",
   "notes": [
-    "【原文持久化与联合早报修复】原文栏目改为将新抓取文章与本地历史归档合并去重（保留近 30 天最多 250 条），已读入文章不再丢失；同时过滤联合早报栏目主页噪音并优化检索，提升报道解析准确率",
-    "【「文 / A」翻译按钮】在英文条目操作栏紧邻收藏新增同尺寸谷歌翻译风格「文 / A」矢量图标，支持一键本地 MLKit 英译中及原文/译文切换",
-    "【爱心与收藏互斥 & 收藏保留原样式】新闻系（关注/新闻/原文）仅展示收藏图标，论坛系仅展示爱心图标且取消点赞同步移出收藏；汇总到「收藏」Tab 时，论坛内容继续保持聊天气泡样式与爱心，新闻/原文保持新闻卡片样式与收藏"
+    "【「文 / A」图标与译文范围调整】重绘更小巧精致的「文 / A」矢量图标与收藏保持视觉体量一致，并将翻译按钮限定仅在「原文」栏目下的英文新闻条目显示",
+    "【克制交互动效】收敛「市场消息」下拉刷新与加载动画：移除列表位移、缩放弹出阴影与脉冲骨架屏，改用 30dp 扁平细边环形指示器，与整体黑白极简调性保持一致"
   ],
   "history": [
+    {
+      "version": "1.2.4",
+      "notes": [
+        "【「文 / A」图标与译文范围调整】重绘更小巧精致的「文 / A」矢量图标与收藏保持视觉体量一致，并将翻译按钮限定仅在「原文」栏目下的英文新闻条目显示",
+        "【克制交互动效】收敛「市场消息」下拉刷新与加载动画：移除列表位移、缩放弹出阴影与脉冲骨架屏，改用 30dp 扁平细边环形指示器，与整体黑白极简调性保持一致"
+      ]
+    },
     {
       "version": "1.2.3",
       "notes": [
@@ -274,91 +280,99 @@
     }
   ],
   "full": {
-    "name": "langlicai-lite-1.2.3.apk",
-    "size": 53088295,
-    "sha256": "5e84b5a14ec914017a26fef00d40a4e1c9b0f461b48e61b06ea6edbb40370761",
-    "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.2.3.apk"
+    "name": "langlicai-lite-1.2.4.apk",
+    "size": 53087211,
+    "sha256": "559899092de70e753f7911bab3dc63f2e29654bd41d55d2569a86956ee6d5d65",
+    "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.2.4.apk"
   },
   "patches": [
     {
-      "name": "langlicai-lite-1.1.6-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.6-to-1.2.4.llpatch",
       "from": "1.1.6",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1350549,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.6-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1291364,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.6-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.7-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.7-to-1.2.4.llpatch",
       "from": "1.1.7",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1261913,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.7-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1263752,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.7-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.8-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.8-to-1.2.4.llpatch",
       "from": "1.1.8",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1269672,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.8-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1243197,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.8-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.9-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.9-to-1.2.4.llpatch",
       "from": "1.1.9",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1243836,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.9-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1252751,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.9-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.10-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.10-to-1.2.4.llpatch",
       "from": "1.1.10",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1262845,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.10-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1274570,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.10-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.11-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.11-to-1.2.4.llpatch",
       "from": "1.1.11",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1236453,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.11-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1249213,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.11-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.1.12-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.1.12-to-1.2.4.llpatch",
       "from": "1.1.12",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1099268,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.1.12-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1116708,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.1.12-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.0-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.2.0-to-1.2.4.llpatch",
       "from": "1.2.0",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1043176,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.2.0-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1100279,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.2.0-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.1-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.2.1-to-1.2.4.llpatch",
       "from": "1.2.1",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 1017899,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.2.1-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 1066819,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.2.1-to-1.2.4.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.2-to-1.2.3.llpatch",
+      "name": "langlicai-lite-1.2.2-to-1.2.4.llpatch",
       "from": "1.2.2",
-      "to": "1.2.3",
-      "tag": "v1.2.3",
-      "size": 795473,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.3/langlicai-lite-1.2.2-to-1.2.3.llpatch"
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 713339,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.2.2-to-1.2.4.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.2.3-to-1.2.4.llpatch",
+      "from": "1.2.3",
+      "to": "1.2.4",
+      "tag": "v1.2.4",
+      "size": 464854,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.4/langlicai-lite-1.2.3-to-1.2.4.llpatch"
     }
   ]
 }
