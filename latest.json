@@ -1,12 +1,20 @@
 {
-  "latest": "1.2.14",
-  "tag": "v1.2.14",
+  "latest": "1.2.15",
+  "tag": "v1.2.15",
   "notes": [
-    "【圆形图标包全面扩容（纳斯达克 100 全覆盖 + Top 50+ 美股 ETF）】从 TradingView 官方 SVG 补齐全部缺失的纳斯达克 100 成分股（含近期调入与热门纳指标的共 34 只）以及 25 家头部资管机构圆形徽标（Vanguard、iShares、SPDR、Invesco、Charles Schwab、J.P.Morgan、VanEck、ProShares、Direxion、GraniteShares、Fidelity、ARK、Dimensional、Capital Group、First Trust、Global X、KraneShares、WisdomTree、Grayscale、Bitwise、Janus Henderson、Avantis、Pacer、DWS、PIMCO），全面覆盖 100% 纳斯达克 100 成分股及 240+ 只主流美股 ETF（含 QQQ/QQQM/VOO/IVV/SPY/SMH/SOXL/NVDL/IBIT/SCHD/JEPI 等全量 Top 50）",
-    "【MyPick Watchlist 视觉精雕】修正标题文字与左侧黑白徽标的光学纵向居中对齐（去除多余字体内边距并校准星标居中）；标题进一步加粗，并将两个字母 i 分别赋予跌色红（MyPick）与涨色绿（Watchlist）点缀",
-    "【持仓标识小公文包】MyPick Watchlist 卡片中标的代码旁的「持仓」文字标签替换为与代码同色、同高的极简矢量小公文包图标"
+    "【圆形图标包全面扩展至标普 500 全覆盖】从 TradingView 官方 SVG 补齐全部标普 500 缺失成分股图标（新增 310 枚 160x160 满画幅高清晰度圆形徽标，涵盖全部 503 只标普 500 成分股、100% 纳斯达克 100 及 240+ 只主流美股 ETF 资管徽标，离线图标库总计扩容至 856 枚）",
+    "【标的代码别名全面兼容】统一并扩展代码别名映射，完整支持拆分新股与代码变更/多类别写法（HONA→HON、VYLR→CTVA、BRKB/BRK-B/BRK.A→BRK.B、BFB/BF-B→BF.B，以及 BK/MMC/FI/SQ/PARA/PSTG/EQR/FB 等历史代码自动匹配对应高清圆形徽标）",
+    "【徽标缓存扩容】提升热力图与自选列表圆形徽标 LRU 内存缓存容量至 280 枚，切换标普 500 全市场热力图更流畅"
   ],
   "history": [
+    {
+      "version": "1.2.15",
+      "notes": [
+        "【圆形图标包全面扩展至标普 500 全覆盖】从 TradingView 官方 SVG 补齐全部标普 500 缺失成分股图标（新增 310 枚 160x160 满画幅高清晰度圆形徽标，涵盖全部 503 只标普 500 成分股、100% 纳斯达克 100 及 240+ 只主流美股 ETF 资管徽标，离线图标库总计扩容至 856 枚）",
+        "【标的代码别名全面兼容】统一并扩展代码别名映射，完整支持拆分新股与代码变更/多类别写法（HONA→HON、VYLR→CTVA、BRKB/BRK-B/BRK.A→BRK.B、BFB/BF-B→BF.B，以及 BK/MMC/FI/SQ/PARA/PSTG/EQR/FB 等历史代码自动匹配对应高清圆形徽标）",
+        "【徽标缓存扩容】提升热力图与自选列表圆形徽标 LRU 内存缓存容量至 280 枚，切换标普 500 全市场热力图更流畅"
+      ]
+    },
     {
       "version": "1.2.14",
       "notes": [
@@ -364,7 +372,7 @@
       "size": 1414186,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.0-to-1.1.6.llpatch",
       "notes": [
-        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.14）"
+        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.15）"
       ]
     },
     {
@@ -375,7 +383,7 @@
       "size": 1012043,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.1-to-1.1.6.llpatch",
       "notes": [
-        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.14）"
+        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.15）"
       ]
     },
     {
@@ -386,7 +394,7 @@
       "size": 920062,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.2-to-1.1.6.llpatch",
       "notes": [
-        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.14）"
+        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.15）"
       ]
     },
     {
@@ -397,7 +405,7 @@
       "size": 754218,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.3-to-1.1.6.llpatch",
       "notes": [
-        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.14）"
+        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.15）"
       ]
     },
     {
@@ -408,7 +416,7 @@
       "size": 718136,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.4-to-1.1.6.llpatch",
       "notes": [
-        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.14）"
+        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.15）"
       ]
     },
     {
@@ -419,7 +427,7 @@
       "size": 381034,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.1.6/langlicai-lite-1.1.5-to-1.1.6.llpatch",
       "notes": [
-        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.14）"
+        "【第 1 步分步升级：过渡至 1.1.6】历史跨版本补丁不再直接构建，请先安装此桥梁包升至 1.1.6，完成后再检查更新（经 1.2.10 即可升至最新 1.2.15）"
       ]
     },
     {
@@ -430,7 +438,7 @@
       "size": 1452371,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.6-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -441,7 +449,7 @@
       "size": 1275233,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.7-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -452,7 +460,7 @@
       "size": 1312298,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.8-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -463,7 +471,7 @@
       "size": 1292981,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.9-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -474,7 +482,7 @@
       "size": 1260162,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.10-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -485,7 +493,7 @@
       "size": 1425720,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.11-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -496,7 +504,7 @@
       "size": 1228552,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.1.12-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -507,7 +515,7 @@
       "size": 1152991,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.0-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -518,7 +526,7 @@
       "size": 1163300,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.1-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -529,7 +537,7 @@
       "size": 1097208,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.2-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -540,7 +548,7 @@
       "size": 1057934,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.3-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -551,7 +559,7 @@
       "size": 1079958,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.4-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -562,7 +570,7 @@
       "size": 1081439,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.5-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -573,7 +581,7 @@
       "size": 1027694,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.6-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -584,7 +592,7 @@
       "size": 1067185,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.7-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
@@ -595,48 +603,56 @@
       "size": 1015057,
       "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.10/langlicai-lite-1.2.8-to-1.2.10.llpatch",
       "notes": [
-        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.14"
+        "【分步升级至 1.2.10 桥梁版】1.2.9 以前历史版本不再直接跨多版本构建，请先安装此桥梁包升至 1.2.10，完成后再检查一次更新即可一键升至最新 1.2.15"
       ]
     },
     {
-      "name": "langlicai-lite-1.2.9-to-1.2.14.llpatch",
+      "name": "langlicai-lite-1.2.9-to-1.2.15.llpatch",
       "from": "1.2.9",
-      "to": "1.2.14",
-      "tag": "v1.2.14",
-      "size": 2674213,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.14/langlicai-lite-1.2.9-to-1.2.14.llpatch"
+      "to": "1.2.15",
+      "tag": "v1.2.15",
+      "size": 9345274,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.15/langlicai-lite-1.2.9-to-1.2.15.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.10-to-1.2.14.llpatch",
+      "name": "langlicai-lite-1.2.10-to-1.2.15.llpatch",
       "from": "1.2.10",
-      "to": "1.2.14",
-      "tag": "v1.2.14",
-      "size": 2643030,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.14/langlicai-lite-1.2.10-to-1.2.14.llpatch"
+      "to": "1.2.15",
+      "tag": "v1.2.15",
+      "size": 9327825,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.15/langlicai-lite-1.2.10-to-1.2.15.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.11-to-1.2.14.llpatch",
+      "name": "langlicai-lite-1.2.11-to-1.2.15.llpatch",
       "from": "1.2.11",
-      "to": "1.2.14",
-      "tag": "v1.2.14",
-      "size": 2558579,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.14/langlicai-lite-1.2.11-to-1.2.14.llpatch"
+      "to": "1.2.15",
+      "tag": "v1.2.15",
+      "size": 9215151,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.15/langlicai-lite-1.2.11-to-1.2.15.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.12-to-1.2.14.llpatch",
+      "name": "langlicai-lite-1.2.12-to-1.2.15.llpatch",
       "from": "1.2.12",
-      "to": "1.2.14",
-      "tag": "v1.2.14",
-      "size": 2408386,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.14/langlicai-lite-1.2.12-to-1.2.14.llpatch"
+      "to": "1.2.15",
+      "tag": "v1.2.15",
+      "size": 9069925,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.15/langlicai-lite-1.2.12-to-1.2.15.llpatch"
     },
     {
-      "name": "langlicai-lite-1.2.13-to-1.2.14.llpatch",
+      "name": "langlicai-lite-1.2.13-to-1.2.15.llpatch",
       "from": "1.2.13",
-      "to": "1.2.14",
-      "tag": "v1.2.14",
-      "size": 2311030,
-      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.14/langlicai-lite-1.2.13-to-1.2.14.llpatch"
+      "to": "1.2.15",
+      "tag": "v1.2.15",
+      "size": 8976377,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.15/langlicai-lite-1.2.13-to-1.2.15.llpatch"
+    },
+    {
+      "name": "langlicai-lite-1.2.14-to-1.2.15.llpatch",
+      "from": "1.2.14",
+      "to": "1.2.15",
+      "tag": "v1.2.15",
+      "size": 7333038,
+      "url": "https://github.com/Longwishine/langlicai-lite-releases/releases/download/v1.2.15/langlicai-lite-1.2.14-to-1.2.15.llpatch"
     }
   ]
 }
