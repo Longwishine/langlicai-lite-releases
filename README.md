@@ -4,7 +4,7 @@
 
 # 浪理财 Lite · LangLiCai Lite
 
-**零自建后端 · 原生 Android 24·7 全天候投资组合看板**
+**沪深港美全市场股票ETF支持 · 原生 Android 24·7 全天候投资组合看板**
 
 美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · Liquid Glass 液态玻璃交互 · `.llpatch` 毫秒级增量热更新
 
