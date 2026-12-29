@@ -94,10 +94,20 @@
 
 ---
 
-## 🗺️ 双市场热力图一览
+## 📱 实机演示：直板手机 & 折叠屏自适应
 
 <div align="center">
-  <img src="assets/heatmap-preview.png" width="100%" alt="标普 500 与沪深全 A 前 500 热力图展示" />
+  <img src="assets/live-devices.jpg" width="100%" alt="直板手机与折叠屏实机演示" />
+</div>
+
+> **同套原生代码自适应双形态**：展开折叠屏后首页代币池自动扩展为宽屏多列滚动，总资产与收益网格等比舒展，底部 **Liquid Glass** 悬浮导航栏实时采样模糊底层卡片内容。
+
+---
+
+## 🗺️ 双市场热力图实机一览
+
+<div align="center">
+  <img src="assets/heatmap-live.jpg" width="100%" alt="标普 500 与沪深全 A 前 500 实机热力图展示" />
 </div>
 
 > 热力图左上角支持一键点击轮换 **「美股 ⇄ 沪深 ⇄ 持仓」**；A 股方块在任何面积下均优先以高清品牌图标与公司名呈现，告别密密麻麻的 6 位数字代码。
