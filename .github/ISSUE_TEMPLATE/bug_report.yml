@@ -1,0 +1,47 @@
+name: 🐛 问题反馈 (Bug Report)
+description: 报告浪理财 Lite 的崩溃、行情显示异常、UI 错位或更新问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本
+      description: 可在「数据」页底部或系统应用信息中查看（例如 v1.3.13）
+      placeholder: "v1.3.13"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号与系统版本
+      description: 如折叠屏请注明展开/折叠状态
+      placeholder: "例如：Samsung Galaxy Z Fold6 / Android 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块
+      options:
+        - 总览 / 代币池 / 持仓组合表现
+        - 明细 / 自选 (MyHoldings / MyPicks)
+        - 市场 / 环球指数
+        - 热力图 (美股 / 沪深 / 持仓)
+        - 市场消息 (快讯 / 搜索 / 翻译)
+        - 分享卡片
+        - 增量更新 (.llpatch) / OneDrive 备份
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请简要描述发生了什么、当前所处交易时段（盘中/盘前/盘后/夜盘/周末）及复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望表现
+      placeholder: "正常情况下应该如何显示或响应"

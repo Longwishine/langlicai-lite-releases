@@ -1,0 +1,17 @@
+name: 💡 功能建议 (Feature Request)
+description: 提出新功能想法、交互优化或数据源建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 你希望实现什么功能或优化？
+      description: 请清晰描述使用场景与期望效果
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 参考案例或补充说明（可选）
+      description: 可附上设计思路或同类应用参考

@@ -1,28 +1,37 @@
 <div align="center">
 
-<img src="assets/app-icon.png" width="108" height="108" alt="浪理财 Lite 图标" />
+<img src="assets/app-icon.png" width="104" height="104" alt="浪理财 Lite 图标" />
 
 # 浪理财 Lite · LangLiCai Lite
 
 **零自建后端 · 原生 Android 24·7 全天候投资组合看板**
 
-美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · Liquid Glass 液态玻璃交互 · `.llpatch` 毫秒级增量热更新
+美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · 5 大财经快讯 · Liquid Glass 液态玻璃交互 · `.llpatch` 增量热更新
 
 <p>
   <a href="https://github.com/Longwishine/langlicai-lite-releases/releases/latest">
     <img src="https://img.shields.io/github/v/release/Longwishine/langlicai-lite-releases?style=for-the-badge&color=16a34a&label=Latest%20Release" alt="Latest Release" />
   </a>
+  <a href="https://github.com/Longwishine/langlicai-lite-releases/releases">
+    <img src="https://img.shields.io/github/downloads/Longwishine/langlicai-lite-releases/total?style=for-the-badge&color=0ea5e9&label=Downloads" alt="Downloads" />
+  </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026--35)-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Architecture-Zero%20Backend-2563eb?style=for-the-badge" alt="Zero Backend" />
-  <img src="https://img.shields.io/badge/OTA-.llpatch%201~3MB-9333ea?style=for-the-badge" alt="llpatch OTA" />
+  <img src="https://img.shields.io/badge/OTA-.llpatch%200.5~3MB-9333ea?style=for-the-badge" alt="llpatch OTA" />
 </p>
 
 <p>
   <a href="https://github.com/Longwishine/langlicai-lite-releases/releases/latest"><strong>📥 下载最新 APK</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Longwishine/langlicai-lite-releases/releases"><strong>📦 查看历史版本与补丁</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Longwishine/langlicai-lite-releases/releases/latest/download/latest.json"><strong>📡 实时更新清单 (latest.json)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-实机演示直板手机--折叠屏自适应"><strong>📱 实机演示</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-双市场热力图实机一览"><strong>🗺️ 500/500 热力图</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-数据源与容灾接力矩阵"><strong>📡 数据源矩阵</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-零后端架构与-llpatch-增量热更新"><strong>⚡ 增量热更新</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-常见问题-faq"><strong>❓ FAQ</strong></a>
 </p>
 
 <br />
@@ -48,9 +57,9 @@
     <td width="50%" valign="top">
       <h3>🌐 24·7 全天候多源行情引擎</h3>
       <ul>
-        <li><strong>零自建服务器</strong>：全部行情、分时、K 线、汇率与财经快讯由客户端直连公开数据源，账本与缓存 100% 本地持久化。</li>
-        <li><strong>智能时段无缝接力</strong>：常规盘中直连腾讯行情；美股盘前/盘后/夜盘接力 <strong>百度股市通 → 东财 → TradingView BOATS</strong>；周末/休市接入 <strong>Trade.xyz → Binance TradFi → Polymarket</strong>。</li>
-        <li><strong>国内网络自适应</strong>：冷启动检测到中国大陆 IP 自动切至「只看盘中」保障秒开体验。</li>
+        <li><strong>零自建服务器</strong>：全部行情、分时、K 线、汇率与快讯由客户端直连公开数据源，账本与缓存 100% 本地持久化。</li>
+        <li><strong>百度股市通最高优先级</strong>：盘前/盘后/夜盘在 TradingView 秒级全量点亮后，自动为自选、持仓与龙头并发升级 <strong>百度股市通 → 东财</strong> 报价。</li>
+        <li><strong>周末不打烊</strong>：接入 <strong>Trade.xyz → Binance TradFi → Polymarket</strong>；中国大陆 IP 冷启动自动切「只看盘中」。</li>
       </ul>
     </td>
   </tr>
@@ -85,7 +94,7 @@
       <h3>🚀 纯云端 <code>.llpatch</code> 增量热更新</h3>
       <ul>
         <li>基于 <strong>GitHub Actions</strong> 全自动签名出包、桥梁链校验与毫秒级发布，彻底告别本机打包依赖。</li>
-        <li>字节级 <code>LLPATCH1</code> 差分仅 <strong>1~3 MB</strong>（完整包的 2%~7%），App 内一键覆盖升级，持仓流水零上传、零丢失。</li>
+        <li>字节级 <code>LLPATCH1</code> 差分仅 <strong>0.5~3 MB</strong>（完整包的 1%~7%），App 内一键覆盖升级，持仓流水零上传、零丢失。</li>
         <li>每次覆盖升级冷启动自动弹出图文并茂的 <strong>What's New</strong> 亮点介绍，新功能一目了然。</li>
       </ul>
     </td>
@@ -110,7 +119,20 @@
   <img src="assets/heatmap-live.jpg" width="100%" alt="标普 500 与沪深全 A 前 500 实机热力图展示" />
 </div>
 
-> 热力图左上角支持一键点击轮换 **「美股 ⇄ 沪深 ⇄ 持仓」**；A 股方块在任何面积下均优先以高清品牌图标与公司名呈现，告别密密麻麻的 6 位数字代码。
+> 热力图左上角支持一键点击轮换 **「美股 ⇄ 沪深 ⇄ 持仓」**；A 股沿用与美股一致的压缩逻辑，仅在美股回退显示英文 `symbol` 的情形下保留展示中文公司名，绝不回退 6 位数字代码。
+
+---
+
+## 📡 数据源与容灾接力矩阵
+
+| 场景 / 市场 | 首选主力数据源 | 备用 / 兜底接力链 | 说明与校验机制 |
+| --- | --- | --- | --- |
+| **A 股 / 港股 / 美股常规盘中** | 腾讯行情 (`qt.gtimg.cn`) | 腾讯分时 / `fqkline` | 10 线程单波全并发，直读 `5D / 10D / 年初至今 / A股 5 分钟` |
+| **美股盘前 / 盘后** | **百度股市通** | 东方财富 → TradingView Scanner | 热力图 TV 秒级点亮后自动由百度升级覆盖 |
+| **美股夜盘 (`20:00–04:00 ET`)** | **百度股市通** | 东方财富 (`f833=2`) → TV BOATS WS | 4 路并行 125 股 WebSocket 快照 + 成交量核验 |
+| **美股周末 / 节假日休市** | **Trade.xyz** (HIP-3 `xyz`) | Binance TradFi → Polymarket → 盘后现货 | 内置 `0.65..1.45` 合理性护栏与商品防碰撞，**永不改写现货市值** |
+| **市场消息（快讯聚合）** | 华尔街见闻 · 金十 · 财联社 | 同花顺美股 · 腾讯自选股持仓新闻 | 5 源并发去重，智能识别持仓标的与国家指数胶囊 |
+| **环球市场指数与汇率** | 腾讯指数 / 公开汇率 | 分时与 K 线缓存 | 六大洲分组、平面矢量国旗、九档市场天气 |
 
 ---
 
@@ -132,7 +154,7 @@ flowchart LR
 
     subgraph OTA["🚀 公开增量发布通道"]
         JSON["latest.json<br/>（零缓存直连清单）"]
-        PATCH["~1–3 MB .llpatch<br/>（桥梁链全覆盖）"]
+        PATCH["~0.5–3 MB .llpatch<br/>（桥梁链全覆盖）"]
     end
 
     CN & EXT & NEWS --> UI
@@ -141,13 +163,13 @@ flowchart LR
     PATCH --> Updater
 ```
 
-### 为什么更新包只有 1~3 MB？
+### 为什么更新包只有 0.5~3 MB？
 
 | 特性 | 说明 |
 | --- | --- |
-| **字节级差分（`LLPATCH1`）** | 仅对变化的 DEX 与资源做 `bsdiff4` 差分，保留原有高清图标与未变字节，升级包体积仅为完整 APK（~45 MB）的 **2%~7%**。 |
+| **字节级差分（`LLPATCH1`）** | 仅对变化的 DEX 与资源做 `bsdiff4` 差分，保留原有高清图标与未变字节，升级包体积仅为完整 APK（~45.6 MB）的 **1%~7%**。 |
 | **桥梁链（Bridge Chain）** | 通过历史桥梁节点连接，无论你停留在 `v1.1.x`、`v1.2.x` 还是 `v1.3.x`，均可在 App 内 **自动跳转接力** 升至最新版，无需卸载重装。 |
-| **端侧安全校验** | 所有 `.llpatch` 均附带原签名私钥校验与目标 APK SHA-256 逐字节比对，合成后与官方完整包比特级一致；账本、自选与缓存全程零上传。 |
+| **端侧安全校验** | 所有 `.llpatch` 均附带原签名私钥校验与目标 APK SHA-256 逐字节比对，合成后与官方完整包比特级一致；详见 [安全与校验说明](SECURITY.md)。 |
 
 ---
 
@@ -162,11 +184,39 @@ flowchart LR
 
 ---
 
-## 🆕 最新版本动态（`v1.3.12fix2`）
+## ❓ 常见问题 (FAQ)
 
-- **双市场 500/500 图标满格覆盖**：补齐长鑫科技（`688825`）、宇树科技-W（`688836`）、燧原科技-U（`688801`）、嘉立创（`001232`）、粤芯半导体-U（`301660`）5 枚圆形友好高清图标，首页沪深代币池扩至 **515 只**。
-- **全热力图高并发秒开**：直读腾讯行情内置 `5D / 10D / 年初至今 / A股 5 分钟` 涨跌幅实现 0ms 秒出；`本周 / 本月` 升级 16 线程并发轻量 K 线；常规行情 10 线程单波全并发。
-- **4 秒实时自动刷新**：热力图加载完成后每 **4 秒**自动刷新一次，盘中颜色跃动更及时。
+<details>
+<summary><strong>1. 为什么不需要登录账号，数据保存在哪里？</strong></summary>
+<br />
+浪理财 Lite 采用纯粹的<strong>零自建后端架构</strong>：所有交易流水、持仓、自选股和偏好设置均保存在你手机本地的 SQLite 数据库中，不会上传到任何第三方服务器。如需跨设备迁移，可在「数据」页使用个人 OneDrive 进行签名加密备份与恢复。
+</details>
+
+<details>
+<summary><strong>2. 覆盖安装或 <code>.llpatch</code> 热更新会丢失持仓记录吗？</strong></summary>
+<br />
+不会。所有版本均使用同一把签名证书构建并保留向后兼容的数据库迁移逻辑。通过 App 内「检查更新」自动下载 <code>.llpatch</code> 覆盖安装后，全部账本、自选与行情缓存均会无缝继承。
+</details>
+
+<details>
+<summary><strong>3. 为什么我在国内首次启动时自动进入了「只看盘中」模式？</strong></summary>
+<br />
+为保证国内网络环境下的秒开流畅度，App 在冷启动检测到中国大陆直连 IP 时会自动切至「只看盘中」模式。如果你使用海外网络或希望查看盘前/盘后/夜盘/周末行情，可随时在「数据 → 行情模式」切换回「高级行情 24·7」。
+</details>
+
+<details>
+<summary><strong>4. 如何提交 Bug 反馈或新功能建议？</strong></summary>
+<br />
+欢迎前往本仓库的 <a href="https://github.com/Longwishine/langlicai-lite-releases/issues/new/choose">Issues 页面</a>，使用内置的「问题反馈」或「功能建议」表单提交设备型号、版本号及复现步骤。
+</details>
+
+---
+
+## 🆕 最新版本动态（`v1.3.13`）
+
+- **热力图延长时段恢复「百度股市通」最高优先级**：盘前/盘后/夜盘在 TradingView 秒级全量点亮后，自动为自选、持仓、钻取行业及前 60 龙头并发升级百度股市通（次选东方财富）报价，且同轮刷新不再被 TV 回退覆盖。
+- **A 股与美股热力图压缩逻辑完全统一**：A 股方块沿用与美股完全一致的多级压缩规则，仅在美股回退显示英文代码（`symbol`）的情形下保留展示中文公司名。
+- **全量 500/500 图标 & 4 秒自动刷新**：美股标普 500 与沪深全 A 前 500（含长鑫科技、宇树科技-W、燧原科技-U、嘉立创、粤芯半导体-U）双 500/500 满格覆盖，加载完成后每 4 秒自动实时刷新。
 
 > 更多历史版本记录与下载文件请查看 [**Releases 页面**](https://github.com/Longwishine/langlicai-lite-releases/releases)。
 
