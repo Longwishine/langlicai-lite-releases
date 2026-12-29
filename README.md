@@ -4,9 +4,9 @@
 
 # 浪理财 Lite · LangLiCai Lite
 
-**零自建后端 · 原生 Android 24·7 全天候投资组合看板**
+**极致轻量化多源行情聚合 · 原生 Android 24·7 全天候投资组合看板**
 
-美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · 5 大财经快讯 · Liquid Glass 液态玻璃交互 · `.llpatch` 增量热更新
+美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · 30+ 国际大报译文 · 5 大财经快讯 · Liquid Glass 液态玻璃交互 · `.llpatch` 增量热更新
 
 <p>
   <a href="https://github.com/Longwishine/langlicai-lite-releases/releases/latest">
@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/github/downloads/Longwishine/langlicai-lite-releases/total?style=for-the-badge&color=0ea5e9&label=Downloads" alt="Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026--35)-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
-  <img src="https://img.shields.io/badge/Architecture-Zero%20Backend-2563eb?style=for-the-badge" alt="Zero Backend" />
+  <img src="https://img.shields.io/badge/Engine-Edge%20Aggregation-2563eb?style=for-the-badge" alt="Edge Aggregation" />
   <img src="https://img.shields.io/badge/OTA-.llpatch%200.5~3MB-9333ea?style=for-the-badge" alt="llpatch OTA" />
 </p>
 
@@ -29,7 +29,7 @@
   &nbsp;·&nbsp;
   <a href="#-数据源与容灾接力矩阵"><strong>📡 数据源矩阵</strong></a>
   &nbsp;·&nbsp;
-  <a href="#-零后端架构与-llpatch-增量热更新"><strong>⚡ 增量热更新</strong></a>
+  <a href="#-端侧直连架构与-llpatch-增量热更新"><strong>⚡ 架构与热更新</strong></a>
   &nbsp;·&nbsp;
   <a href="#-常见问题-faq"><strong>❓ FAQ</strong></a>
 </p>
@@ -55,9 +55,9 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 24·7 全天候多源行情引擎</h3>
+      <h3>🌐 极致轻量化多源行情聚合</h3>
       <ul>
-        <li><strong>零自建服务器</strong>：全部行情、分时、K 线、汇率与快讯由客户端直连公开数据源，账本与缓存 100% 本地持久化。</li>
+        <li><strong>无中转直连竞速</strong>：摒弃臃肿中转服务损耗，端侧 10~16 线程并发调度多路公开权威网关，实时做数据校验、去重与容灾接力，毫秒级响应。</li>
         <li><strong>百度股市通最高优先级</strong>：盘前/盘后/夜盘在 TradingView 秒级全量点亮后，自动为自选、持仓与龙头并发升级 <strong>百度股市通 → 东财</strong> 报价。</li>
         <li><strong>周末不打烊</strong>：接入 <strong>Trade.xyz → Binance TradFi → Polymarket</strong>；中国大陆 IP 冷启动自动切「只看盘中」。</li>
       </ul>
@@ -65,11 +65,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📰 市场消息 & 环球市场</h3>
+      <h3>📰 国际大报译文 · 市场消息 & 环球市场</h3>
       <ul>
-        <li><strong>5 大快讯源并发聚合</strong>：直连 <strong>华尔街见闻 · 金十 · 财联社 · 同花顺 · 腾讯自选股</strong>，支持「持仓相关 / 全部快讯 / 收藏」三频道滑动、跨频道搜索、关注词筛选与端侧财经英译中。</li>
-        <li><strong>智能胶囊联动</strong>：自动识别快讯提及的持仓股票与国家/地区，点击胶囊直达标的 K 线速览或对应市场指数。</li>
-        <li><strong>环球市场天气</strong>：覆盖六大洲主流指数、平面几何国旗、九档市场天气评分与双指缩放世界地图。</li>
+        <li><strong>5 大快讯 + 30+ 国际大报聚合</strong>：直连 <strong>华尔街见闻 · 金十 · 财联社 · 同花顺 · 腾讯自选股</strong>，并深度汇聚 <strong>WSJ 华尔街日报 · Bloomberg 彭博社 · FT 金融时报 · Reuters 路透社 · Barron's 巴伦周刊 · CNBC · NYT · 联合早报 · 南华早报</strong> 等 30 余家外媒。</li>
+        <li><strong>四级端侧英译中 & 关注词体系</strong>：内置 <strong>有道 / Bing / Google / ML Kit</strong> 翻译管线，外媒头条自动译为简体中文并支持原声切换；支持<strong>自动联动持仓生成 + 手动自定义关注词</strong>、屏蔽词与媒体开关。</li>
+        <li><strong>智能胶囊 & 环球市场天气</strong>：自动识别持仓与国家胶囊直达 K 线/指数；涵盖六大洲指数、平面国旗、九档市场天气与双指缩放世界地图。</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -131,25 +131,26 @@
 | **美股盘前 / 盘后** | **百度股市通** | 东方财富 → TradingView Scanner | 热力图 TV 秒级点亮后自动由百度升级覆盖 |
 | **美股夜盘 (`20:00–04:00 ET`)** | **百度股市通** | 东方财富 (`f833=2`) → TV BOATS WS | 4 路并行 125 股 WebSocket 快照 + 成交量核验 |
 | **美股周末 / 节假日休市** | **Trade.xyz** (HIP-3 `xyz`) | Binance TradFi → Polymarket → 盘后现货 | 内置 `0.65..1.45` 合理性护栏与商品防碰撞，**永不改写现货市值** |
-| **市场消息（快讯聚合）** | 华尔街见闻 · 金十 · 财联社 | 同花顺美股 · 腾讯自选股持仓新闻 | 5 源并发去重，智能识别持仓标的与国家指数胶囊 |
+| **市场消息（中文快讯）** | 华尔街见闻 · 金十 · 财联社 | 同花顺美股 · 腾讯自选股持仓新闻 | 5 源并发去重，支持**自动持仓联动 + 手动关注词**与智能胶囊 |
+| **国际大报（外媒聚合）** | **WSJ · Bloomberg · FT · Reuters** 等 30+ 家 | 有道 · Bing · Google · ML Kit 四级翻译 | 自动译为简体中文、原声切换，支持关注词、屏蔽词与媒体开关 |
 | **环球市场指数与汇率** | 腾讯指数 / 公开汇率 | 分时与 K 线缓存 | 六大洲分组、平面矢量国旗、九档市场天气 |
 
 ---
 
-## ⚡ 零后端架构与 `.llpatch` 增量热更新
+## ⚡ 端侧直连架构与 `.llpatch` 增量热更新
 
 ```mermaid
 flowchart LR
-    subgraph App["📱 浪理财 Lite 客户端（无自建后端）"]
+    subgraph App["📱 浪理财 Lite 客户端（极致轻量化多源聚合引擎）"]
         Ledger["本地 SQLite 账本<br/>& 隐私持仓"]
-        UI["Liquid Glass UI<br/>热力图 · 走势 · 市场消息"]
+        UI["Liquid Glass UI<br/>热力图 · 走势 · 国际大报"]
         Updater["内置热更新器<br/>验签 · 合并 · 覆盖安装"]
     end
 
-    subgraph Feeds["🌐 公开行情与资讯直连"]
+    subgraph Feeds["🌐 端侧并发直连数据源"]
         CN["A股 / 港股 / 美股常规<br/>腾讯行情 · K 线 · 分时"]
         EXT["美股延长时段 & 周末<br/>百度 · 东财 · BOATS · PERP"]
-        NEWS["5 大财经快讯 & 环球指数<br/>见闻 · 金十 · 财联社 · 同花顺 · 腾讯"]
+        NEWS["5 大快讯 & 30+ 国际大报<br/>WSJ · Bloomberg · FT · 端侧译文"]
     end
 
     subgraph OTA["🚀 公开增量发布通道"]
@@ -189,7 +190,7 @@ flowchart LR
 <details>
 <summary><strong>1. 为什么不需要登录账号，数据保存在哪里？</strong></summary>
 <br />
-浪理财 Lite 采用纯粹的<strong>零自建后端架构</strong>：所有交易流水、持仓、自选股和偏好设置均保存在你手机本地的 SQLite 数据库中，不会上传到任何第三方服务器。如需跨设备迁移，可在「数据」页使用个人 OneDrive 进行签名加密备份与恢复。
+浪理财 Lite 采用<strong>极致轻量化的端侧直连多源聚合架构</strong>：客户端直接向多家权威行情与资讯网关并发拉取并完成竞速去重，所有交易流水、持仓、自选股和偏好设置均保存在你手机本地的 SQLite 数据库中，无需经过任何第三方中转服务器。如需跨设备迁移，可在「数据」页使用个人 OneDrive 进行签名加密备份与恢复。
 </details>
 
 <details>
