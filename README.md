@@ -4,7 +4,7 @@
 
 # 浪理财 Lite · LangLiCai Lite
 
-**沪深港美全市场股票ETF支持 · 原生 Android 24·7 全天候投资组合看板**
+**零自建后端 · 原生 Android 24·7 全天候投资组合看板**
 
 美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · Liquid Glass 液态玻璃交互 · `.llpatch` 毫秒级增量热更新
 
@@ -56,6 +56,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>📰 市场消息 & 环球市场</h3>
+      <ul>
+        <li><strong>5 大快讯源并发聚合</strong>：直连 <strong>华尔街见闻 · 金十 · 财联社 · 同花顺 · 腾讯自选股</strong>，支持「持仓相关 / 全部快讯 / 收藏」三频道滑动、跨频道搜索、关注词筛选与端侧财经英译中。</li>
+        <li><strong>智能胶囊联动</strong>：自动识别快讯提及的持仓股票与国家/地区，点击胶囊直达标的 K 线速览或对应市场指数。</li>
+        <li><strong>环球市场天气</strong>：覆盖六大洲主流指数、平面几何国旗、九档市场天气评分与双指缩放世界地图。</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h3>🫧 原生 Liquid Glass 液态玻璃交互</h3>
       <ul>
         <li>Android 13+ 启用 GPU <strong>AGSL <code>RuntimeShader</code></strong> 光学折射、Vogel 盘高斯磨砂与色彩色散；低版本自适应 <code>RenderEffect</code> 与快速模糊。</li>
@@ -63,12 +71,22 @@
         <li>全界面完整适配 <strong>深色 / 浅色双主题</strong> 与 <strong>折叠屏内外屏自适应排版</strong>。</li>
       </ul>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📊 持仓、自选与 9:16 高清分享卡</h3>
       <ul>
         <li><strong>MyHoldings & MyPicks Watchlist</strong>：自动锁定加入时点外显报价作为自选基准，支持紧凑/宽松视图与时段图标化。</li>
         <li><strong>7 档组合走势</strong>：<code>5分钟 / 1小时 / 全天 / 5日 / 日K / 周K / 月K</code> 加权汇总与成本虚线参考。</li>
         <li>一键导出 <code>9:16</code> 金属质感分享卡（持仓、自选、走势、已实现收益、热力图、环球市场天气），支持 OneDrive 签名云备份。</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 纯云端 <code>.llpatch</code> 增量热更新</h3>
+      <ul>
+        <li>基于 <strong>GitHub Actions</strong> 全自动签名出包、桥梁链校验与毫秒级发布，彻底告别本机打包依赖。</li>
+        <li>字节级 <code>LLPATCH1</code> 差分仅 <strong>1~3 MB</strong>（完整包的 2%~7%），App 内一键覆盖升级，持仓流水零上传、零丢失。</li>
+        <li>每次覆盖升级冷启动自动弹出图文并茂的 <strong>What's New</strong> 亮点介绍，新功能一目了然。</li>
       </ul>
     </td>
   </tr>
@@ -92,14 +110,14 @@
 flowchart LR
     subgraph App["📱 浪理财 Lite 客户端（无自建后端）"]
         Ledger["本地 SQLite 账本<br/>& 隐私持仓"]
-        UI["Liquid Glass UI<br/>热力图 · 走势 · 快讯"]
+        UI["Liquid Glass UI<br/>热力图 · 走势 · 市场消息"]
         Updater["内置热更新器<br/>验签 · 合并 · 覆盖安装"]
     end
 
     subgraph Feeds["🌐 公开行情与资讯直连"]
         CN["A股 / 港股 / 美股常规<br/>腾讯行情 · K 线 · 分时"]
-        EXT["美股延长时段<br/>百度 · 东财 · TV BOATS"]
-        WK["周末 / 休市 PERP<br/>Trade.xyz · Binance · Polymarket"]
+        EXT["美股延长时段 & 周末<br/>百度 · 东财 · BOATS · PERP"]
+        NEWS["5 大财经快讯 & 环球指数<br/>见闻 · 金十 · 财联社 · 同花顺 · 腾讯"]
     end
 
     subgraph OTA["🚀 公开增量发布通道"]
@@ -107,7 +125,7 @@ flowchart LR
         PATCH["~1–3 MB .llpatch<br/>（桥梁链全覆盖）"]
     end
 
-    CN & EXT & WK --> UI
+    CN & EXT & NEWS --> UI
     Ledger --> UI
     JSON --> Updater
     PATCH --> Updater
