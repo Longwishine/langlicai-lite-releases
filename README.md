@@ -6,7 +6,7 @@
 
 **极致轻量化多源行情聚合 · 原生 Android 24·7 全天候投资组合看板**
 
-美股 S&P 500 & 沪深全 A 前 500 双市场热力图 · 30+ 国际大报译文 · 5 大财经快讯 · Liquid Glass 液态玻璃交互 · `.llpatch` 增量热更新
+美股 526 股 & 沪深全 A 前 500 双市场热力图 · 30+ 国际大报译文 · 5 大财经快讯 · Liquid Glass 液态玻璃交互 · `.llpatch` 增量热更新
 
 <p>
   <a href="https://github.com/Longwishine/langlicai-lite-releases/releases/latest">
@@ -23,9 +23,11 @@
 <p>
   <a href="https://github.com/Longwishine/langlicai-lite-releases/releases/latest"><strong>📥 下载最新 APK</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/Longwishine/langlicai-lite-for-macos"><strong>🖥️ macOS 客户端</strong></a>
+  &nbsp;·&nbsp;
   <a href="#-实机演示直板手机--折叠屏自适应"><strong>📱 实机演示</strong></a>
   &nbsp;·&nbsp;
-  <a href="#-双市场热力图实机一览"><strong>🗺️ 500/500 热力图</strong></a>
+  <a href="#-双市场热力图实机一览"><strong>🗺️ 双市场热力图</strong></a>
   &nbsp;·&nbsp;
   <a href="#-数据源与容灾接力矩阵"><strong>📡 数据源矩阵</strong></a>
   &nbsp;·&nbsp;
@@ -47,11 +49,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔥 双市场 500/500 全景热力图</h3>
+      <h3>🔥 双市场 526 + 500 全景热力图</h3>
       <ul>
-        <li><strong>全部美股</strong>：完整收录 500 家标普 500 成分股，GICS 三级行业（11 / 25 / 128）逐层钻取。</li>
-        <li><strong>沪深全 A 前 500</strong>：按实时总市值纳入前 500 大 A 股（含长鑫科技、宇树科技-W、燧原科技-U 等新股），东财三级中文行业（26 / 74 / 138）。</li>
-        <li><strong>双 500/500 高清圆形图标</strong>，10~16 线程并发秒开，支持 <code>1D / 5D / 10D / 5分钟 / 本周 / 本月 / 年初至今</code>，加载后每 <strong>4 秒</strong>自动实时刷新。</li>
+        <li><strong>美股 526 股</strong>：完整收录标普 500 + 26 只热门非标普新标的（<code>ANT</code> / <code>SPCX</code> / <code>TSM</code> / <code>ASML</code> / <code>ARM</code> / <code>CRWV</code> / <code>RKLB</code> / <code>NBIS</code> 等），GICS 三级行业逐层钻取。</li>
+        <li><strong>沪深全 A 前 500 & 持仓热力图</strong>：按实时总市值纳入前 500 大 A 股（含长鑫、宇树、燧原等新股），东财三级中文行业；持仓视角专属<strong>「开仓至今」</strong>相对成本涨跌维度（同步支持智能延长时段）。</li>
+        <li><strong>1060+ 高清圆形品牌图标</strong>（额外覆盖 42 只 <code>SNOW / NET / CHKP / S / 奇安信</code> 等网安与云安全标的），10~16 线程并发秒开，每 <strong>4 秒</strong>自动实时刷新。</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -83,19 +85,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📊 持仓、自选与 9:16 高清分享卡</h3>
+      <h3>📊 持仓、自选、全量分享卡与 OneDrive 备份</h3>
       <ul>
-        <li><strong>MyHoldings & MyPicks Watchlist</strong>：自动锁定加入时点外显报价作为自选基准，支持紧凑/宽松视图与时段图标化。</li>
-        <li><strong>7 档组合走势</strong>：<code>5分钟 / 1小时 / 全天 / 5日 / 日K / 周K / 月K</code> 加权汇总与成本虚线参考。</li>
-        <li>一键导出 <code>9:16</code> 金属质感分享卡（持仓、自选、走势、已实现收益、热力图、环球市场天气），支持 OneDrive 签名云备份。</li>
+        <li><strong>MyHoldings & MyPicks Watchlist</strong>：自动锁定加入时点外显报价作为自选基准，支持紧凑/宽松视图与时段图标化；7 档组合走势全天严对齐实时总资产与今日收益。</li>
+        <li><strong>9:16 金属质感高清分享卡</strong>：<code>MyHoldings</code> 持仓分享卡全量展开不折叠，覆盖持仓、自选、走势、已实现收益、热力图与环球市场天气。</li>
+        <li><strong>OneDrive 极简全量云备份</strong>：一键全量同步流水、持仓、自选、关注词及屏蔽设置，活跃时自动清理 7 天前旧备份。</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 纯云端 <code>.llpatch</code> 增量热更新</h3>
+      <h3>🚀 纯云端 <code>.llpatch</code> 增量热更新 & 跨端生态</h3>
       <ul>
-        <li>基于 <strong>GitHub Actions</strong> 全自动签名出包、桥梁链校验与毫秒级发布，彻底告别本机打包依赖。</li>
-        <li>字节级 <code>LLPATCH1</code> 差分仅 <strong>0.5~3 MB</strong>（完整包的 1%~7%），App 内一键覆盖升级，持仓流水零上传、零丢失。</li>
+        <li>基于 <strong>GitHub Actions</strong> 全自动签名出包、桥梁链校验与毫秒级发布，字节级 <code>LLPATCH1</code> 差分仅 <strong>0.5~3 MB</strong>，App 内一键覆盖升级。</li>
         <li>每次覆盖升级冷启动自动弹出图文并茂的 <strong>What's New</strong> 亮点介绍，新功能一目了然。</li>
+        <li>同时提供 Apple Silicon <a href="https://github.com/Longwishine/langlicai-lite-for-macos"><strong>macOS 客户端</strong></a>（60fps 沙盒容器版 + SwiftUI 纯原生版），桌面与移动端无缝协同。</li>
       </ul>
     </td>
   </tr>
